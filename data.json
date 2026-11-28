@@ -1,6 +1,6 @@
 {
   "title": "GTA 6 Running Log",
-  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 28 Nov 2026, 3:11 PM AEST.",
+  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 29 Nov 2026, 8:12 AM AEST.",
   "calloutLead": "How to read this log",
   "calloutBody": "Items marked Our chats came from Tyas in this conversation and are listed exactly as given. Items with a link were added from post-launch guides and should be treated as community-sourced until confirmed in-game. Ordinary store-robbery keypad codes are randomised and are not listed. This page was built as the first research update on 21 Nov 2026, Australia/Brisbane.",
   "properties": [
@@ -10,7 +10,7 @@
     },
     {
       "label": "Last updated",
-      "value": "28 Nov 2026, 3:11 PM AEST"
+      "value": "29 Nov 2026, 8:12 AM AEST"
     },
     {
       "label": "Official patches",
@@ -75,7 +75,27 @@
     "https://www.middleeastgamer.com/gta-6-leviathan-location/",
     "https://leonidaplayers.com/guides/gta-6-capri-cops-mission-how-to-get-arrested-and-unlock-the-secret-quest",
     "https://leonidaplayers.com/guides/gta-6-peewees-billboards-locations-mr-enigma-outfit",
-    "https://leonidaplayers.com/guides/gta-6-polar-bear-location-free-the-bear-sell-to-bret"
+    "https://leonidaplayers.com/guides/gta-6-polar-bear-location-free-the-bear-sell-to-bret",
+    "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+    "https://gta6-japan.com/en/guides/free-hauners-h-at-brooks-boatworks-key-lento/",
+    "https://gta6map.io/weapon/gun-nut-sms-01",
+    "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+    "https://www.middleeastgamer.com/gta-6-domestobot-location/",
+    "https://www.gtabase.com/gta-6/articles/how-to-find-dexter-morgans-apartment-in-gta-6",
+    "https://gta6vcity.com/en/guides/gta6-breaking-bad-house/",
+    "https://gamerant.com/gta-6-mattresses-geographies-of-trash-location-ahol-street-art/",
+    "https://gamerant.com/gta-6-nudist-rooftop-pool-party-location/",
+    "https://its-rock.com/news/gta-6-killer-clown-elevator-and-tallaloko-ritual-room-easter-eggs-mwzudxyw",
+    "https://gta6bugs.com/news/gta-6-graphics-downgrade-after-update-01-002-002",
+    "https://www.gamebyte.com/gta-6-topless-glitch/",
+    "https://www.gtabase.com/gta-6/weapons/ejs-k17",
+    "https://www.gtabase.com/gta-6/weapons/copperheads-w-14",
+    "https://www.gtabase.com/gta-6/weapons/brainwasher-1992",
+    "https://www.gtabase.com/gta-6/weapons/tyrones-w-10",
+    "https://www.gtabase.com/gta-6/weapons/mahi-nipper-38",
+    "https://www.gtabase.com/gta-6/weapons/nightmare-kz-59",
+    "https://www.gtabase.com/gta-6/weapons/shack-attack-w-14",
+    "https://www.gtabase.com/gta-6/weapons/pocketblast-dsg"
   ],
   "footer": "This is a living log. Future updates should edit this same Page rather than creating a new one.",
   "currentMission": "Discharge Time",
@@ -1388,6 +1408,38 @@
           "thumb": "door",
           "img": "img/items/southside-storage-1010-garage.webp",
           "imgSource": "https://www.youtube.com/watch?v=IQpqRl7axu8"
+        },
+        {
+          "item": "Lavieja garage, Frogswater (Emancipator Stallion)",
+          "location": "120113",
+          "note": "Detached wooden garage on the loop road west of Ambrosia. The clue is on the back of the Anthony's Auto Repair card in the mine tunnel north of Leonida State Prison.",
+          "source": [
+            "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+            "GTA BOOM"
+          ],
+          "thumb": "door"
+        },
+        {
+          "item": "Moreau garage (Nancy's Crawler)",
+          "location": "6156",
+          "note": "Read the number on the PC in the hut beside the radio tower; the garage is in northern Lummox County.",
+          "source": [
+            "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+            "GTA BOOM"
+          ],
+          "thumb": "door",
+          "img": "img/items/moreau-garage-nancys-crawler.webp",
+          "imgSource": "https://www.youtube.com/watch?v=7xhD4H74I9Y"
+        },
+        {
+          "item": "Crosstown Police Station side door (Pegassi Infernus)",
+          "location": "5270 (from Randy's job brief)",
+          "note": "For Randy's Wish List job: use the side door just right of the parking booth. Take the code from Randy's WhatUp message, since job codes can differ.",
+          "source": [
+            "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+            "GTA BOOM"
+          ],
+          "thumb": "door"
         }
       ]
     },
@@ -1791,7 +1843,9 @@
             "https://mygamepadtester.com/blogs/gta-6-unique-weapons-locations",
             "MyGamepadTester (GTABase data)"
           ],
-          "thumb": "revolver"
+          "thumb": "revolver",
+          "img": "img/items/lyles-hl-38.webp",
+          "imgSource": "https://www.youtube.com/watch?v=S23IV4KN7Dw"
         },
         {
           "item": "Martha's 1992",
@@ -2083,7 +2137,9 @@
             "https://gta6map.city/secrets/gold-tec9-buccaneer-lummox-compound/",
             "GTA6 Map City"
           ],
-          "thumb": "smg"
+          "thumb": "smg",
+          "img": "img/items/golden-tec-9.webp",
+          "imgSource": "https://www.youtube.com/watch?v=JyhgnMKV8Qg"
         },
         {
           "item": "Explorer's Knife",
@@ -2596,6 +2652,134 @@
           "thumb": "shotgun",
           "img": "img/items/cpd-moreland-850.webp",
           "imgSource": "https://www.youtube.com/watch?v=s8cVlVZ6zM8"
+        },
+        {
+          "item": "Gun Nut SMS-01 Sniper",
+          "location": "Gun Nut House, south Key Lento near the Wonder Whale: gun case on the kitchen counter",
+          "note": "Climb the outside stairs and break in; the owner is armed. The house also has a safe with cash, a Hauners H-AT in the bathtub, a Goodwin LMG 6 and a shotgun in a bedroom.",
+          "source": [
+            "https://gta6map.io/weapon/gun-nut-sms-01",
+            "GTA6Map.io"
+          ],
+          "thumb": "sniper",
+          "img": "img/items/gun-nut-sms-01.webp",
+          "imgSource": "https://www.youtube.com/watch?v=nk4DeTIJiA0"
+        },
+        {
+          "item": "Hauners H-AT (Gun Nut House bathtub)",
+          "location": "Gun Nut House, south-east Key Lento (ammo icon near Jason's home): bathtub behind the shower curtain",
+          "note": "Free rocket launcher as Jason once free roam opens in Chapter 1. Trunk storage needs Building a Life first.",
+          "source": [
+            "https://gta6-japan.com/en/guides/free-hauners-h-at-brooks-boatworks-key-lento/",
+            "GTA6 Japan"
+          ],
+          "thumb": "launcher"
+        },
+        {
+          "item": "Hauners H-AT (Brooks Boatworks)",
+          "location": "Upper floor of the largest warehouse, Brooks Boatworks, north Port Gellhorn",
+          "note": "Second free rocket launcher, available in Chapter 2. Enter through the unlocked blue gate under the bridge and the gap in the fence.",
+          "source": [
+            "https://gta6-japan.com/en/guides/free-hauners-h-at-brooks-boatworks-key-lento/",
+            "GTA6 Japan"
+          ],
+          "thumb": "launcher"
+        },
+        {
+          "item": "Furry DW-9",
+          "location": "Reward from the No Paws Clause mission (furries' Starfish Island hideout)",
+          "note": "Unique SMG with furry artwork; pick the gun instead of the $15,000 cash.",
+          "source": [
+            "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+            "GTAbase"
+          ],
+          "thumb": "smg",
+          "img": "img/items/furry-dw-9.webp",
+          "imgSource": "https://gamerant.com/gta-6-furry-location-fury-dw9-gun/"
+        },
+        {
+          "item": "EJ's K17",
+          "location": "Next to dirt racer EJ's body by the railroad tracks, Manifest Canyon",
+          "note": "Personalised unique pistol, a free world pickup.",
+          "source": [
+            "https://www.gtabase.com/gta-6/weapons/ejs-k17",
+            "GTAbase"
+          ],
+          "thumb": "pistol"
+        },
+        {
+          "item": "Copperheads W-14",
+          "location": "Yellow shipping container full of sporting goods, Millport harbor (north-east of Millport)",
+          "note": "Suppressed tactical rifle with an Ambrosia Copperheads wrap. You need the container cutter from Chapter 3.",
+          "source": [
+            "https://www.gtabase.com/gta-6/weapons/copperheads-w-14",
+            "GTAbase"
+          ],
+          "thumb": "rifle"
+        },
+        {
+          "item": "Brainwasher 1922",
+          "location": "Ruined lab inside the brainwashing program, Big Pine bunker",
+          "note": "Reward for the secret Project Rumba (Brainwashing) mission; worn pistol with a trippy paint job.",
+          "source": [
+            "https://www.gtabase.com/gta-6/weapons/brainwasher-1992",
+            "GTAbase"
+          ],
+          "thumb": "pistol"
+        },
+        {
+          "item": "Tyrone's W-10",
+          "location": "Reward for finishing all of Tyrone's missions",
+          "note": "Gold-plated unique SMG, given for helping take out a rival operation.",
+          "source": [
+            "https://www.gtabase.com/gta-6/weapons/tyrones-w-10",
+            "GTAbase"
+          ],
+          "thumb": "smg",
+          "img": "img/items/tyrones-w-10.webp",
+          "imgSource": "https://www.youtube.com/watch?v=_Adl4UlKbc8"
+        },
+        {
+          "item": "Mahi Nipper .38",
+          "location": "Sold only at Chuck's Tackle & Shot, Key Lento ($1,160)",
+          "note": "Fish-wrap unique pistol.",
+          "source": [
+            "https://www.gtabase.com/gta-6/weapons/mahi-nipper-38",
+            "GTAbase"
+          ],
+          "thumb": "pistol"
+        },
+        {
+          "item": "Nightmare KZ-59",
+          "location": "Sold only at Rodgers Ranch, near Port Gellhorn",
+          "note": "Heavily modded, zombie-themed unique assault rifle.",
+          "source": [
+            "https://www.gtabase.com/gta-6/weapons/nightmare-kz-59",
+            "GTAbase"
+          ],
+          "thumb": "rifle",
+          "img": "img/items/nightmare-kz-59.webp",
+          "imgSource": "https://www.youtube.com/watch?v=0ye-109-knY"
+        },
+        {
+          "item": "Shack Attack W-14",
+          "location": "Sold only at Richardson Hunting Supplies, Big Pine",
+          "note": "Tactical rifle in a tropical Leonidan colour scheme.",
+          "source": [
+            "https://www.gtabase.com/gta-6/weapons/shack-attack-w-14",
+            "GTAbase"
+          ],
+          "thumb": "rifle"
+        },
+        {
+          "item": "Pocketblast DSG",
+          "location": "Sold only at Griffin Shooting Range, Balsero",
+          "note": "Suppressed burst-fire unique SMG.",
+          "source": [
+            "https://www.gtabase.com/gta-6/weapons/pocketblast-dsg",
+            "GTAbase"
+          ],
+          "thumb": "smg"
         }
       ]
     },
@@ -3314,7 +3498,9 @@
             "https://gta6map.city/secrets/gold-tec9-buccaneer-lummox-compound/",
             "GTA6 Map City"
           ],
-          "thumb": "muscle"
+          "thumb": "muscle",
+          "img": "img/items/upgraded-buccaneer.webp",
+          "imgSource": "https://www.youtube.com/watch?v=JyhgnMKV8Qg"
         },
         {
           "item": "Lake Tallaloko estate helicopter",
@@ -3360,7 +3546,9 @@
             "https://gta6bugs.com/easter-eggs/presidents-bunker-codes-russo-pistol-tank",
             "GTA6BUGS"
           ],
-          "thumb": "truck"
+          "thumb": "truck",
+          "img": "img/items/hauners-ridgway-tank.webp",
+          "imgSource": "https://www.youtube.com/watch?v=c8rx2LD6AX0"
         },
         {
           "item": "Bang Bros Escalade",
@@ -5964,11 +6152,11 @@
         },
         {
           "item": "Furry fox-suit encounter",
-          "location": "Random night police standoff in and around Vice City",
-          "note": "Rescue the man in the fox suit, lose the cops and drive the furries home; reward is cash or a colourful custom SMG.",
+          "location": "Miramar Drive, Crosstown (sometimes Bayside), about 9 PM-4 AM, Chapter 3 onwards",
+          "note": "Strangers & Freaks mission No Paws Clause: hold D-pad Up and pick Offer Ride for Chase, lose the cops in the garage, then drive the furries to their Starfish Island hideout. Pick the Furry DW-9 or $15,000.",
           "source": [
-            "https://gta6bugs.com/easter-eggs/furry-fox-suit-police-encounter",
-            "GTA6BUGS"
+            "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+            "GTAbase"
           ],
           "thumb": "dog",
           "img": "img/items/furry-fox-encounter.webp",
@@ -6192,11 +6380,11 @@
         },
         {
           "item": "Pennywise-style killer clown",
-          "location": "A certain elevator at night, around 3 AM (building not yet named)",
-          "note": "IT nod: the doors open on a clown who chases you rather than a one-shot jump scare.",
+          "location": "Balloon-filled lift (not the Out of Order one) left of the Haymarket building lobby, western Ocean Beach; at night, reportedly after midnight to about 4 AM",
+          "note": "IT nod: ride the balloon lift to the roof; the lights go out and a knife-wielding clown appears, but it doesn't hurt you. No known reward.",
           "source": [
-            "https://gta6map.city/secrets/pennywise-elevator-killer-clown/",
-            "GTA6 Map City"
+            "https://its-rock.com/news/gta-6-killer-clown-elevator-and-tallaloko-ritual-room-easter-eggs-mwzudxyw",
+            "It's Rock"
           ],
           "thumb": "egg",
           "img": "img/items/pennywise-killer-clown-elevator.webp",
@@ -6242,7 +6430,9 @@
             "https://gta6map.city/secrets/greyfriars-bobby-dog-grave/",
             "GTA6 Map City"
           ],
-          "thumb": "dog"
+          "thumb": "dog",
+          "img": "img/items/dog-guarding-grave.webp",
+          "imgSource": "https://www.youtube.com/watch?v=X_5Buu0MSJE"
         },
         {
           "item": "Sassafras Road ghost",
@@ -6282,7 +6472,9 @@
             "https://gta6map.city/secrets/talking-cow-save-me-encounter/",
             "GTA6 Map City"
           ],
-          "thumb": "note"
+          "thumb": "note",
+          "img": "img/items/talking-cow.webp",
+          "imgSource": "https://www.youtube.com/watch?v=VT6Z3VM7ymA"
         },
         {
           "item": "William Tell game",
@@ -6849,6 +7041,64 @@
           "thumb": "egg",
           "img": "img/items/polar-bear-animal-truck.webp",
           "imgSource": "https://www.youtube.com/watch?v=259izvu2SLs"
+        },
+        {
+          "item": "Domestobot (Vice City Stories robot)",
+          "location": "Back storeroom, Levelheaded Machining Co. warehouse by Logan's Machine Shop, NW 17th St, Salton (north of the highway)",
+          "note": "Get in over the roof from the dumpster. Lock on and flip it off (L2+R1 on PS5) to open a hidden compartment with $1,400 and a Crowex Submerge watch.",
+          "source": [
+            "https://www.middleeastgamer.com/gta-6-domestobot-location/",
+            "Middle East Gamer"
+          ],
+          "thumb": "egg",
+          "img": "img/items/domestobot-hidden-stash.webp",
+          "imgSource": "https://www.middleeastgamer.com/gta-6-domestobot-location/"
+        },
+        {
+          "item": "Dexter kill room (Gun Nut House garage)",
+          "location": "Garage of the Gun Nut House, south Key Lento",
+          "note": "Break in to find plastic sheeting, lined-up knives and blood. The house also has the Gun Nut SMS-01 and a rocket launcher in the bathtub.",
+          "source": [
+            "https://www.gtabase.com/gta-6/articles/how-to-find-dexter-morgans-apartment-in-gta-6",
+            "GTAbase"
+          ],
+          "thumb": "home",
+          "img": "img/items/dexter-kill-room-key-lento.webp",
+          "imgSource": "https://www.youtube.com/watch?v=gs_66AXjGes"
+        },
+        {
+          "item": "Possible Breaking Bad house",
+          "location": "Loop road just east of Boone Speedway, Hamlet",
+          "note": "Abandoned single-storey house with a green awning, a blue dumpster, an empty backyard pool and 'Nino' graffiti by the kitchen. A player find, unconfirmed.",
+          "source": [
+            "https://gta6vcity.com/en/guides/gta6-breaking-bad-house/",
+            "GTA6VC"
+          ],
+          "thumb": "home"
+        },
+        {
+          "item": "AHOL mattresses (Geographies of Trash)",
+          "location": "10 numbered mattresses across Vice-Dale County (Tequesta, Salton, Bayside, La Perle, Little Cuba, Southside, Ocean Beach)",
+          "note": "Scan all 10 with WAiNK to finish one AHOL Street Art set; most are in plain sight.",
+          "source": [
+            "https://gamerant.com/gta-6-mattresses-geographies-of-trash-location-ahol-street-art/",
+            "Game Rant"
+          ],
+          "thumb": "note",
+          "img": "img/items/ahol-mattresses.webp",
+          "imgSource": "https://gamerant.com/gta-6-mattresses-geographies-of-trash-location-ahol-street-art/"
+        },
+        {
+          "item": "Nudist rooftop pool party",
+          "location": "Calique Hotel roof, Ocean Beach, near the Scarface spot: lift to the rooftop pool level, then go left",
+          "note": "Clothing-optional party that only gets a map icon once you find it; the gym to the right is the same. Partners react if you bring them.",
+          "source": [
+            "https://gamerant.com/gta-6-nudist-rooftop-pool-party-location/",
+            "Game Rant"
+          ],
+          "thumb": "egg",
+          "img": "img/items/calique-nudist-pool-party.webp",
+          "imgSource": "https://gamerant.com/gta-6-nudist-rooftop-pool-party-location/"
         }
       ]
     },
@@ -9978,6 +10228,116 @@
             "GTA6BUGS"
           ],
           "thumb": "texture"
+        },
+        {
+          "item": "Hot Together relationship stuck below 4/4",
+          "location": "Jason and Lucia relationship meter (PS5) #0461",
+          "note": "The meter won't reach 4/4 even with daily time together. A padlock on the meter means it's story-locked. Do longer activities together and don't stay apart too long.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-cant-reach-hot-together-relationship-stuck-below-44-461",
+            "GTA6BUGS"
+          ],
+          "thumb": "stuck"
+        },
+        {
+          "item": "Refuel fails at Southside gas station",
+          "location": "Southside gas station pump (PS5) #0462",
+          "note": "The character lifts the pump and puts it straight back. Try another pump or station with the engine off; police cars and tow trucks get no services option.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-cant-refuel-at-the-southside-gas-station-pump-goes-back-in-462",
+            "GTA6BUGS"
+          ],
+          "thumb": "glitch"
+        },
+        {
+          "item": "Bayside safehouse bed has no sleep prompt",
+          "location": "From the start of Chapter 3, both characters (Xbox) #0458",
+          "note": "No bed prompt or minimap icon. Try each character's side of the bed or switch characters, and use coffee or energy drinks meanwhile.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-cant-sleep-in-the-bayside-safehouse-in-chapter-3-no-bed-prompt-or-458",
+            "GTA6BUGS"
+          ],
+          "thumb": "softlock"
+        },
+        {
+          "item": "Car cuts out and pulls over with hazards",
+          "location": "Any car while driving, often around a call or text (Xbox) #0459",
+          "note": "The ignition dies, hazards come on and it won't start or reverse. Getting out and back in fixes it for a while.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-car-stops-by-itself-while-driving-and-pulls-over-with-hazards-on-459",
+            "GTA6BUGS"
+          ],
+          "thumb": "glitch"
+        },
+        {
+          "item": "Credit Check won't start: Raul never calls",
+          "location": "After Crosstown Traffic, Chapter 3 (PS5/Xbox) #0466",
+          "note": "Clear every open Chapter 3 task and read all texts on both phones, then play as one character and wait for the call.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-credit-check-not-starting-raul-doesnt-call-after-crosstown-traffic-466",
+            "GTA6BUGS"
+          ],
+          "thumb": "softlock"
+        },
+        {
+          "item": "Custom hood missing after gas-station repair",
+          "location": "Personal car with a custom hood (PS5) #0465",
+          "note": "If the hood gets knocked off, a gas-station repair returns the car with no hood. Repair at a mod shop or reselect the hood there.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-custom-hood-missing-after-repairing-your-car-at-a-gas-station-465",
+            "GTA6BUGS"
+          ],
+          "thumb": "glitch"
+        },
+        {
+          "item": "Fall under the map through a patio door",
+          "location": "Back patio door of a house at the south end of Bellville (Xbox) #0463",
+          "note": "Looks like missing collision on one door. Use the front door or the open garage instead.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-falling-under-the-map-through-a-back-patio-door-in-south-bellville-463",
+            "GTA6BUGS"
+          ],
+          "thumb": "clip"
+        },
+        {
+          "item": "Hands clip through Driftair plane controls",
+          "location": "Driftair planes only (Xbox) #0464",
+          "note": "Visual only; the plane still flies. Switch to an outside camera to hide it.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-hands-go-through-the-flight-controls-in-driftair-planes-464",
+            "GTA6BUGS"
+          ],
+          "thumb": "animation"
+        },
+        {
+          "item": "Jason's stamina bar shorter at max stats",
+          "location": "Stats screen, Strength and Cardio 4/4 (PS5) #0460",
+          "note": "Jason's stamina bar shows shorter than his health bar while Lucia's match. Possibly display-only; Rockstar hasn't said.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-jasons-stamina-bar-shorter-than-health-at-44-strength-and-cardio-460",
+            "GTA6BUGS"
+          ],
+          "thumb": "glitch"
+        },
+        {
+          "item": "Blurrier graphics since update 01.002.002",
+          "location": "PS5, PS5 Pro and Xbox Series X|S since 23 Nov (US time)",
+          "note": "Players report blurrier textures, more pop-in and stronger depth of field; Rockstar hasn't commented. A full console restart (not Rest Mode/Quick Resume) or toggling HDR helped some.",
+          "source": [
+            "https://gta6bugs.com/news/gta-6-graphics-downgrade-after-update-01-002-002",
+            "GTA6BUGS"
+          ],
+          "thumb": "texture"
+        },
+        {
+          "item": "Lucia top-removal outfit glitch",
+          "location": "Wardrobe exploit, Chapter 2+",
+          "note": "Mix a saved outfit, a denim jacket and a bulletproof vest, then destroy the vest; the top doesn't come back. The look can't be saved as an outfit.",
+          "source": [
+            "https://www.gamebyte.com/gta-6-topless-glitch/",
+            "GameByte"
+          ],
+          "thumb": "glitch"
         }
       ]
     }
