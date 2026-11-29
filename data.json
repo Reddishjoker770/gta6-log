@@ -1,6 +1,6 @@
 {
   "title": "GTA 6 Running Log",
-  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 29 Nov 2026, 8:12 AM AEST.",
+  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 29 Nov 2026, 3:05 PM AEST.",
   "calloutLead": "How to read this log",
   "calloutBody": "Items marked Our chats came from Tyas in this conversation and are listed exactly as given. Items with a link were added from post-launch guides and should be treated as community-sourced until confirmed in-game. Ordinary store-robbery keypad codes are randomised and are not listed. This page was built as the first research update on 21 Nov 2026, Australia/Brisbane.",
   "properties": [
@@ -10,7 +10,7 @@
     },
     {
       "label": "Last updated",
-      "value": "29 Nov 2026, 8:12 AM AEST"
+      "value": "29 Nov 2026, 3:05 PM AEST"
     },
     {
       "label": "Official patches",
@@ -95,7 +95,17 @@
     "https://www.gtabase.com/gta-6/weapons/mahi-nipper-38",
     "https://www.gtabase.com/gta-6/weapons/nightmare-kz-59",
     "https://www.gtabase.com/gta-6/weapons/shack-attack-w-14",
-    "https://www.gtabase.com/gta-6/weapons/pocketblast-dsg"
+    "https://www.gtabase.com/gta-6/weapons/pocketblast-dsg",
+    "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
+    "https://digitalnexus.pl/en/gta-6/police-in-safehouse-glitch/",
+    "https://in.ign.com/grand-theft-auto-vi/277711/gta-6-players-encounter-invincible-npc",
+    "https://www.gamesradar.com/games/grand-theft-auto/i-rescued-a-hogtied-old-man-from-bdsm-hell-in-gta-6-and-all-i-got-was-usd3-000/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots/",
+    "https://gamerant.com/gta-6-sisters-of-the-sea-get-crystal-for-rosebud-grand-theft-auto-6/",
+    "https://www.dexerto.com/gta/gta-6-developer-shares-heartbreaking-story-behind-baby-daughters-in-game-memorial-3431682/",
+    "https://gta6bugs.com/bugs/gta-6-falling-through-the-floor-at-the-y-hotel-near-the-basketball-court-469",
+    "https://gta6bugs.com/bugs/gta-6-stunt-jumps-not-counting-cant-progress-audacity-stunts-467",
+    "https://gta6bugs.com/bugs/gta-6-wreath-neck-tattoo-missing-from-tattoo-shops-468"
   ],
   "footer": "This is a living log. Future updates should edit this same Page rather than creating a new one.",
   "currentMission": "Discharge Time",
@@ -2705,7 +2715,9 @@
             "https://www.gtabase.com/gta-6/weapons/ejs-k17",
             "GTAbase"
           ],
-          "thumb": "pistol"
+          "thumb": "pistol",
+          "img": "img/items/ejs-k17.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/ejs-k17"
         },
         {
           "item": "Copperheads W-14",
@@ -2715,7 +2727,9 @@
             "https://www.gtabase.com/gta-6/weapons/copperheads-w-14",
             "GTAbase"
           ],
-          "thumb": "rifle"
+          "thumb": "rifle",
+          "img": "img/items/copperheads-w-14.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/copperheads-w-14"
         },
         {
           "item": "Brainwasher 1922",
@@ -2725,7 +2739,9 @@
             "https://www.gtabase.com/gta-6/weapons/brainwasher-1992",
             "GTAbase"
           ],
-          "thumb": "pistol"
+          "thumb": "pistol",
+          "img": "img/items/brainwasher-1922.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/brainwasher-1992"
         },
         {
           "item": "Tyrone's W-10",
@@ -2747,7 +2763,9 @@
             "https://www.gtabase.com/gta-6/weapons/mahi-nipper-38",
             "GTAbase"
           ],
-          "thumb": "pistol"
+          "thumb": "pistol",
+          "img": "img/items/mahi-nipper-38.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/mahi-nipper-38"
         },
         {
           "item": "Nightmare KZ-59",
@@ -2769,7 +2787,9 @@
             "https://www.gtabase.com/gta-6/weapons/shack-attack-w-14",
             "GTAbase"
           ],
-          "thumb": "rifle"
+          "thumb": "rifle",
+          "img": "img/items/shack-attack-w-14.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/shack-attack-w-14"
         },
         {
           "item": "Pocketblast DSG",
@@ -2779,7 +2799,9 @@
             "https://www.gtabase.com/gta-6/weapons/pocketblast-dsg",
             "GTAbase"
           ],
-          "thumb": "smg"
+          "thumb": "smg",
+          "img": "img/items/pocketblast-dsg.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/pocketblast-dsg"
         }
       ]
     },
@@ -6709,7 +6731,7 @@
         {
           "item": "Deep Roots Memorial Sanctuary",
           "location": "Deep Roots Cemetery, Bluegrass area, just north of Hamlet",
-          "note": "Developers' memorial with cenotaphs naming Rockstar staff and their friends and family. No reward.",
+          "note": "Developers' memorial with cenotaphs naming Rockstar staff and their friends and family, including Evelyn Stone (8 Apr 2023), Rockstar dev Bradley Stone's daughter, and dev Matt Green's mother Bev (Dexerto). No reward.",
           "source": [
             "https://gta6bugs.com/easter-eggs/deep-roots-memorial-sanctuary-developers-memorial-hamlet",
             "GTA6BUGS"
@@ -7099,6 +7121,16 @@
           "thumb": "egg",
           "img": "img/items/calique-nudist-pool-party.webp",
           "imgSource": "https://gamerant.com/gta-6-nudist-rooftop-pool-party-location/"
+        },
+        {
+          "item": "Bathrobe woman's hogtied husband",
+          "location": "Woman in a bathrobe under a billboard at a quiet intersection near the Port Gellhorn motel (evening, as Jason); leads to her farmhouse",
+          "note": "Random encounter: get her husband down from the sex swing; he wakes up on the way to the river. Pays $3,000 by BuckMe.",
+          "source": [
+            "https://www.gamesradar.com/games/grand-theft-auto/i-rescued-a-hogtied-old-man-from-bdsm-hell-in-gta-6-and-all-i-got-was-usd3-000/",
+            "GamesRadar"
+          ],
+          "thumb": "egg"
         }
       ]
     },
@@ -8113,6 +8145,26 @@
           "thumb": "rifle",
           "img": "img/items/bret-unique-animals.webp",
           "imgSource": "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/"
+        },
+        {
+          "item": "Meditation spots (11 spots, 18 meditations)",
+          "location": "Jason gets one of 2 tutorial spots; Swamp, Smooth Sand, Worn Stone, Red Rocks, Seaside, Water Wheel, Jutting Cliff and Waterfall for each character; Ascent last, as a couple",
+          "note": "Each meditation raises max Focus. Ascent appears on the map once the others are done, and 18 meditations unlock the trophy.",
+          "source": [
+            "https://www.gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots/",
+            "GamesRadar"
+          ],
+          "thumb": "focus"
+        },
+        {
+          "item": "Rosebud's crystal (Sisters of the Sea)",
+          "location": "Dodos mission Sisters of the Sea, manatee tank at the aquarium",
+          "note": "Say yes, dive and use Focus to find it, and she lets you keep it. It has no known use yet, and refusing changes nothing else.",
+          "source": [
+            "https://gamerant.com/gta-6-sisters-of-the-sea-get-crystal-for-rosebud-grand-theft-auto-6/",
+            "Game Rant"
+          ],
+          "thumb": "optional"
         }
       ],
       "steps": [
@@ -8134,7 +8186,7 @@
       "id": "glitches",
       "short": "Glitches",
       "heading": "Glitches and Bugs",
-      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (126 entries, file updated 26 Nov 2026, 10:08 PM AEST), plus extra reports found by research. Rockstar's first post-launch update, 01.002.002, came out on 23 Nov 2026 (US time) with official patch notes; see its entry below. Fixes listed there are noted on the matching bugs.",
+      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (129 entries, file updated 29 Nov 2026, 11:04 AM AEST), plus extra reports found by research. Rockstar's first post-launch update, 01.002.002, came out on 23 Nov 2026 (US time) with official patch notes; see its entry below. Fixes listed there are noted on the matching bugs.",
       "items": [
         {
           "item": "Prologue: Lucia falls through the map after being tased",
@@ -10336,6 +10388,68 @@
           "source": [
             "https://www.gamebyte.com/gta-6-topless-glitch/",
             "GameByte"
+          ],
+          "thumb": "glitch"
+        },
+        {
+          "item": "Stash bag crouch duplication (money glitch)",
+          "location": "Any full stash bag, crouched and standing still; works on 01.002.002",
+          "note": "Drop the bag from the Items wheel, turn only the camera and pick it up again; the value adds each time until it stops (marked bills cap at about $320K). If you can't pick it up, switch character or reload.",
+          "source": [
+            "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
+            "PC Gamer"
+          ],
+          "thumb": "cash"
+        },
+        {
+          "item": "Police follow you into the VC Heights safehouse",
+          "location": "Chapter 3 Vice City safehouse (VC Heights Apts.), clips from after 01.002.002",
+          "note": "Officers walk in and stand around without shooting or arresting. Your wanted stars stay, so it doesn't lose the cops.",
+          "source": [
+            "https://digitalnexus.pl/en/gta-6/police-in-safehouse-glitch/",
+            "DigitalNexus"
+          ],
+          "thumb": "glitch",
+          "img": "img/items/police-vc-heights-safehouse.webp",
+          "imgSource": "https://digitalnexus.pl/en/gta-6/police-in-safehouse-glitch/"
+        },
+        {
+          "item": "Invincible teleporting NPC",
+          "location": "Free roam (Reddit clip by u/seepa-man)",
+          "note": "Sniper hits do nothing; the NPC runs at you, teleports behind you and kills you. Players think it may be a scope-triggered Easter egg; unconfirmed.",
+          "source": [
+            "https://in.ign.com/grand-theft-auto-vi/277711/gta-6-players-encounter-invincible-npc",
+            "IGN India"
+          ],
+          "thumb": "glitch"
+        },
+        {
+          "item": "Falling through the floor at the Y Hotel",
+          "location": "Y Hotel floor by the exit to the basketball courts, PS5",
+          "note": "A collision hole drops you through the map. Use another exit or the outside path. No patch yet.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-falling-through-the-floor-at-the-y-hotel-near-the-basketball-court-469",
+            "GTA6BUGS"
+          ],
+          "thumb": "clip"
+        },
+        {
+          "item": "Stunt jumps stop counting (AudaCity Stunts stuck)",
+          "location": "Anywhere on the map, Xbox Series X|S",
+          "note": "No stunt registers, so the AudaCity Stunts jobs can't progress. Restarting and older saves didn't help; no fix yet.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-stunt-jumps-not-counting-cant-progress-audacity-stunts-467",
+            "GTA6BUGS"
+          ],
+          "thumb": "softlock"
+        },
+        {
+          "item": "Wreath neck tattoo missing from tattoo shops",
+          "location": "Every tattoo shop, Chapter 4, PS5",
+          "note": "Check the other character and the Head and Chest lists, or look again after the next mission. No confirmed fix.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-wreath-neck-tattoo-missing-from-tattoo-shops-468",
+            "GTA6BUGS"
           ],
           "thumb": "glitch"
         }
