@@ -1,6 +1,6 @@
 {
   "title": "GTA 6 Running Log",
-  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 29 Nov 2026, 3:05 PM AEST.",
+  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 30 Nov 2026, 8:15 AM AEST.",
   "calloutLead": "How to read this log",
   "calloutBody": "Items marked Our chats came from Tyas in this conversation and are listed exactly as given. Items with a link were added from post-launch guides and should be treated as community-sourced until confirmed in-game. Ordinary store-robbery keypad codes are randomised and are not listed. This page was built as the first research update on 21 Nov 2026, Australia/Brisbane.",
   "properties": [
@@ -10,7 +10,7 @@
     },
     {
       "label": "Last updated",
-      "value": "29 Nov 2026, 3:05 PM AEST"
+      "value": "30 Nov 2026, 8:15 AM AEST"
     },
     {
       "label": "Official patches",
@@ -105,7 +105,22 @@
     "https://www.dexerto.com/gta/gta-6-developer-shares-heartbreaking-story-behind-baby-daughters-in-game-memorial-3431682/",
     "https://gta6bugs.com/bugs/gta-6-falling-through-the-floor-at-the-y-hotel-near-the-basketball-court-469",
     "https://gta6bugs.com/bugs/gta-6-stunt-jumps-not-counting-cant-progress-audacity-stunts-467",
-    "https://gta6bugs.com/bugs/gta-6-wreath-neck-tattoo-missing-from-tattoo-shops-468"
+    "https://gta6bugs.com/bugs/gta-6-wreath-neck-tattoo-missing-from-tattoo-shops-468",
+    "https://www.thegamer.com/gta-6-red-dead-redemption-undead-nightmare-easter-egg/",
+    "https://gamerant.com/gta-6-serial-killer-karen-location/",
+    "https://www.gtaboom.com/how-to-find-the-vercetti-estate-in-gta-6-a2d6",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/",
+    "https://gamerant.com/gta-6-all-permanent-stat-upgrades-health-stamina-focus-boosts-grand-theft-auto-6/",
+    "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+    "https://totalgta.com/gta-6-tattoo-parlour-and-hair-salon-locations/",
+    "https://gta6.house/guides/gta-6-rainbow-rolex-daytona-free-watch",
+    "https://www.dualshockers.com/gta-6-all-main-story-missions/",
+    "https://gta6bugs.com/news/gta-6-jason-softlock-day-10-fix-coming",
+    "https://gta6bugs.com/bugs/gta-6-cartel-heist-your-custom-weapons-dont-carry-into-the-heist-471",
+    "https://gta6bugs.com/bugs/gta-6-crouch-not-working-cant-crouch-with-any-control-setting-470",
+    "https://gta6bugs.com/bugs/gta-6-steering-wheel-option-missing-from-the-mod-shop-interior-menu-472",
+    "https://gta6bugs.com/bugs/gta-6-license-plate-changes-to-bob-ru-registered-car"
   ],
   "footer": "This is a living log. Future updates should edit this same Page rather than creating a new one.",
   "currentMission": "Discharge Time",
@@ -1759,7 +1774,9 @@
             "https://mygamepadtester.com/blogs/gta-6-unique-weapons-locations",
             "MyGamepadTester (GTABase data)"
           ],
-          "thumb": "revolver"
+          "thumb": "revolver",
+          "img": "img/items/cargo-hl-38.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/cargo-h-l-38"
         },
         {
           "item": "Mercenary LMG 6",
@@ -1997,7 +2014,9 @@
             "https://gta6playertools.com/locations/unique-weapons",
             "GTA 6 Player Tools"
           ],
-          "thumb": "pistol"
+          "thumb": "pistol",
+          "img": "img/items/ptt-youngins-k17.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/ptt-youngin-k17"
         },
         {
           "item": "San4San K17",
@@ -2091,7 +2110,9 @@
             "https://gta6playertools.com/locations/unique-weapons",
             "GTA 6 Player Tools"
           ],
-          "thumb": "revolver"
+          "thumb": "revolver",
+          "img": "img/items/ride-free-hl-38.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/ride-free-h-l-38"
         },
         {
           "item": "The Guardian ES18",
@@ -2567,7 +2588,9 @@
             "https://gta6bugs.com/weapons/jack-sheepe-h-l-38",
             "GTA6BUGS"
           ],
-          "thumb": "pistol"
+          "thumb": "pistol",
+          "img": "img/items/jack-sheepe-hl-38.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/jack-sheepe-h-l-38"
         },
         {
           "item": "Glider crash unique weapon",
@@ -3098,6 +3121,16 @@
           "thumb": "jewellery",
           "img": "img/items/gold-blammer.webp",
           "imgSource": "https://www.youtube.com/watch?v=YmHHM89wpq8"
+        },
+        {
+          "item": "Crowex Octane 'Kaleidoscope' watch (rainbow Daytona)",
+          "location": "Fifth mansion from the left on the north side of Casanova Island, opposite the Pegassi Toros house; rear glass door, top floor, left bedroom bedside table",
+          "note": "Free; open before the end of Chapter 1. Equip it at a wardrobe (Accessories > Watches) to keep it. Counts toward the 34 luxury watches.",
+          "source": [
+            "https://gta6.house/guides/gta-6-rainbow-rolex-daytona-free-watch",
+            "GTA6 House"
+          ],
+          "thumb": "watch"
         }
       ]
     },
@@ -5668,6 +5701,16 @@
           "thumb": "mission"
         },
         {
+          "item": "The End of the Road",
+          "location": "Chapter 5, mission 7 (final mission)",
+          "note": "Not started.",
+          "source": [
+            "https://www.dualshockers.com/gta-6-all-main-story-missions/",
+            "DualShockers"
+          ],
+          "thumb": "mission"
+        },
+        {
           "item": "Steal the Gold Blammer (Yasmani)",
           "location": "Chapter 3 optional job",
           "note": "Ask Yasmani for tips after his Payday Loan jobs; the necklace is in Vice City Gun & Pawn (see Valuables). $15,000; missable.",
@@ -7131,6 +7174,40 @@
             "GamesRadar"
           ],
           "thumb": "egg"
+        },
+        {
+          "item": "Undead Nightmare painting",
+          "location": "Garage in the northernmost building on the Rialto Islands",
+          "note": "Painting of Ayauhtéotl and the jade mask from Red Dead Redemption: Undead Nightmare (also in GTA Online). Spotted by Synth Potato.",
+          "source": [
+            "https://www.thegamer.com/gta-6-red-dead-redemption-undead-nightmare-easter-egg/",
+            "TheGamer"
+          ],
+          "thumb": "egg"
+        },
+        {
+          "item": "Karen, the Lake Bonner serial killer",
+          "location": "Lake Bonner neighbourhood, after midnight; killer's house is the north-west one",
+          "note": "Read the notes on four victims (White Wash by the painted fence, Garden Waste in a garage, Pool Fornicator by the pool, Noise Pollution in a container opened with the Cut-Off Tool). Then go in the side door, turn left and read the note: Karen pepper-sprays and attacks. No reward.",
+          "source": [
+            "https://gamerant.com/gta-6-serial-killer-karen-location/",
+            "Game Rant"
+          ],
+          "thumb": "egg",
+          "img": "img/items/karen-lake-bonner-serial-killer.webp",
+          "imgSource": "https://gamerant.com/gta-6-serial-killer-karen-location/"
+        },
+        {
+          "item": "Vercetti Estate",
+          "location": "Cream-coloured waterfront mansion with columns and a fountain, Starfish Island, Vice City",
+          "note": "Tommy Vercetti's mansion is back. You can walk the grounds, pool and jet ski, but the doors are locked and you can't buy it. The Big Cat Furia is in the driveway.",
+          "source": [
+            "https://www.gtaboom.com/how-to-find-the-vercetti-estate-in-gta-6-a2d6",
+            "GTA BOOM"
+          ],
+          "thumb": "home",
+          "img": "img/items/vercetti-estate.webp",
+          "imgSource": "https://www.gtaboom.com/how-to-find-the-vercetti-estate-in-gta-6-a2d6"
         }
       ]
     },
@@ -7568,6 +7645,36 @@
             "GTA6BUGS"
           ],
           "thumb": "gunstore"
+        },
+        {
+          "item": "Tattoo parlours (11)",
+          "location": "Blood Sugar (Ambrosia), Freedom (Port Gellhorn), Electric Fang (Stockyard), Twa Ponya and Inkomplete (La Perle), Black Spot (Ocean Beach), Cross My Heart (Crosstown), Hyper Ink (Rockridge), Dominion Ink (Downtown), Layin' Ink (Hamlet), The Inked Mermaid (Key Lento)",
+          "note": "Open 24 hours. Find them on the map index (D-pad Right, shirt icon, Style > Tattoos). Electric Fang is Ultimate Edition only.",
+          "source": [
+            "https://totalgta.com/gta-6-tattoo-parlour-and-hair-salon-locations/",
+            "TotalGTA"
+          ],
+          "thumb": "shop"
+        },
+        {
+          "item": "Hair and beauty salons (18)",
+          "location": "Includes Barnacle Beauties (Key Lento), Lori Scott (Watson Bay), Hair By Clair (Capri), Pearl House (Port Gellhorn), Captain Starlings (Ambrosia), A Better You (Belville), Kurt's Barber Shop and Sara's Unisex Salon (Hamlet), plus 10 in Vice City",
+          "note": "Open 24 hours. Most have a few exclusive styles; Sara's is Ultimate Edition only. Your safehouse mirror does free trims and shaves.",
+          "source": [
+            "https://totalgta.com/gta-6-tattoo-parlour-and-hair-salon-locations/",
+            "TotalGTA"
+          ],
+          "thumb": "shop"
+        },
+        {
+          "item": "Zeke's Gadgets",
+          "location": "Tech shop on the map index (clothes icon); open early",
+          "note": "Sells earbuds or earphones for about $150, so you can listen to the radio on foot.",
+          "source": [
+            "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+            "PC Gamer"
+          ],
+          "thumb": "shop"
         }
       ]
     },
@@ -8165,6 +8272,88 @@
             "Game Rant"
           ],
           "thumb": "optional"
+        },
+        {
+          "item": "Iguana shooting challenge (max Focus)",
+          "location": "Woods by the road construction site east of Port Gellhorn, near the alien abduction spot; listen for shouting and gunfire",
+          "note": "Random encounter: take the Duke 556 from the barrel for the practice round, then wager $250 on shooting the iguanas let out of a cage. Win for $250 and a permanent max Focus boost.",
+          "source": [
+            "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/",
+            "GamesRadar"
+          ],
+          "thumb": "focus",
+          "img": "img/items/iguana-shooting-challenge.webp",
+          "imgSource": "https://beebom.com/gta-6-iguana-shooting-challenge/"
+        },
+        {
+          "item": "Experimental Drug (max Health)",
+          "location": "Mill Station Radar Base, Grassrivers (north of Watson Bay): underground lab, treatment room tray by the reclining chair",
+          "note": "Inject it for a permanent max Health increase. One more hidden stat boost besides the five quests above and the iguana challenge.",
+          "source": [
+            "https://gamerant.com/gta-6-all-permanent-stat-upgrades-health-stamina-focus-boosts-grand-theft-auto-6/",
+            "Game Rant"
+          ],
+          "thumb": "pills"
+        },
+        {
+          "item": "Interact from a vehicle",
+          "location": "Hold D-pad Up while driving",
+          "note": "Gives the same interaction options with locals as holding L2/LT on foot.",
+          "source": [
+            "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+            "PC Gamer"
+          ],
+          "thumb": "dpad"
+        },
+        {
+          "item": "Road rage",
+          "location": "Press R3 in a vehicle",
+          "note": "Shortcut to yell at other drivers and people from inside your car.",
+          "source": [
+            "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+            "PC Gamer"
+          ],
+          "thumb": "driving"
+        },
+        {
+          "item": "Flip people off",
+          "location": "Hold L2/LT, then press R1/RB",
+          "note": "Flips off the person you're targeting. Locals don't like it.",
+          "source": [
+            "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+            "PC Gamer"
+          ],
+          "thumb": "aim"
+        },
+        {
+          "item": "Gun optics view",
+          "location": "Aim, then press R3",
+          "note": "Looks through a scope in first person. Without a scope it tightens your spread but slows the camera.",
+          "source": [
+            "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+            "PC Gamer"
+          ],
+          "thumb": "aim"
+        },
+        {
+          "item": "Play without the minimap",
+          "location": "Settings",
+          "note": "Turn-by-turn GPS works without the minimap, with tone and/or voice alerts. Turn the compass on: it shows mission, drop-off and store icons.",
+          "source": [
+            "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+            "PC Gamer"
+          ],
+          "thumb": "driving"
+        },
+        {
+          "item": "Classic control scheme",
+          "location": "Pause menu > Settings",
+          "note": "Switches to GTA 5-style controls: X/A to sprint, Circle/B to melee, Square/X to climb or jump, L3 to crouch. Default has sprint on L3, jump on X/A and melee on Square/X.",
+          "source": [
+            "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+            "GamesRadar"
+          ],
+          "thumb": "dpad"
         }
       ],
       "steps": [
@@ -8186,7 +8375,7 @@
       "id": "glitches",
       "short": "Glitches",
       "heading": "Glitches and Bugs",
-      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (129 entries, file updated 29 Nov 2026, 11:04 AM AEST), plus extra reports found by research. Rockstar's first post-launch update, 01.002.002, came out on 23 Nov 2026 (US time) with official patch notes; see its entry below. Fixes listed there are noted on the matching bugs.",
+      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (129 entries, file updated 29 Nov 2026, 10:02 PM AEST), plus extra reports found by research. Rockstar's first post-launch update, 01.002.002, came out on 23 Nov 2026 (US time) with official patch notes; see its entry below. Fixes listed there are noted on the matching bugs.",
       "items": [
         {
           "item": "Prologue: Lucia falls through the map after being tased",
@@ -8734,7 +8923,7 @@
         {
           "item": "Chapter 3: Jason greyed out after Missing Persons",
           "location": "Kelly County Missing Persons case",
-          "note": "Stuck as Lucia with no mission. Load a manual save from before the final Port Gellhorn warehouse meeting. On 27 Nov GTA6BUGS said 331 of 347 players who rated the fixes (95%) were still stuck; 01.002.002 didn't fix it and Rockstar hasn't commented.",
+          "note": "Stuck as Lucia with no mission. Load a manual save from before the final Port Gellhorn warehouse meeting. On 29 Nov (day 10) GTA6BUGS said 400 of 421 players who rated the fixes found nothing that works and 01.002.002 didn't fix it. One user says Rockstar told him a fix is coming within days; not confirmed by Rockstar.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-chapter-3-jason-greyed-out-softlock-after-missing-persons",
             "GTA6BUGS"
@@ -10452,6 +10641,46 @@
             "GTA6BUGS"
           ],
           "thumb": "glitch"
+        },
+        {
+          "item": "Cartel Heist: your own guns don't come with you",
+          "location": "The Cartel Heist (replay), PS5",
+          "note": "Weapons you had equipped in the planning room vanished when the heist started. Try putting them in your loadout (car trunk or Ammu-Nation locker) before the briefing. No patch yet.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-cartel-heist-your-custom-weapons-dont-carry-into-the-heist-471",
+            "GTA6BUGS"
+          ],
+          "thumb": "glitch"
+        },
+        {
+          "item": "Crouch stops working",
+          "location": "Any time after reloading a session, PS5",
+          "note": "Crouch worked one session and not the next with any control setting. Default crouch is Circle/B, Classic is clicking the left stick; try free roam or a full restart. Single report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-crouch-not-working-cant-crouch-with-any-control-setting-470",
+            "GTA6BUGS"
+          ],
+          "thumb": "stuck"
+        },
+        {
+          "item": "Steering Wheel option missing at mod shops",
+          "location": "Mod shop Interior menu, Xbox Series X|S",
+          "note": "Only Seats, Upholstery, Stitching and Trim show. Try another car or another mod shop; some cars may simply not offer a wheel swap. Single report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-steering-wheel-option-missing-from-the-mod-shop-interior-menu-472",
+            "GTA6BUGS"
+          ],
+          "thumb": "auto-shop"
+        },
+        {
+          "item": "Licence plate changes to 'BOB RU'",
+          "location": "Personal vehicles registered in Chapter 3, PS5 and Xbox",
+          "note": "Custom plates reset to BOB RU. A Pay 'n' Spray changes them back, but only for about a day. Cosmetic only.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-license-plate-changes-to-bob-ru-registered-car",
+            "GTA6BUGS"
+          ],
+          "thumb": "plate"
         }
       ]
     }
