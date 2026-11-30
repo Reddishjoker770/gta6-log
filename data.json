@@ -1,6 +1,6 @@
 {
   "title": "GTA 6 Running Log",
-  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 30 Nov 2026, 3:15 PM AEST.",
+  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 1 Dec 2026, 8:20 AM AEST.",
   "calloutLead": "How to read this log",
   "calloutBody": "Items marked Our chats came from Tyas in this conversation and are listed exactly as given. Items with a link were added from post-launch guides and should be treated as community-sourced until confirmed in-game. Ordinary store-robbery keypad codes are randomised and are not listed. This page was built as the first research update on 21 Nov 2026, Australia/Brisbane.",
   "properties": [
@@ -10,11 +10,11 @@
     },
     {
       "label": "Last updated",
-      "value": "30 Nov 2026, 3:15 PM AEST"
+      "value": "1 Dec 2026, 8:20 AM AEST"
     },
     {
       "label": "Official patches",
-      "value": "01.002.002 released 23 Nov 2026 (US time; PS5 01.002.002 / Xbox 1.0.2.2): crash, weather, autosave, phone-call, Wanted Level, gym deadlift and fence-bag fixes"
+      "value": "01.003.000 (Xbox 1.0.3.0, Title Update 930.087.001) released 30 Nov 2026: 117 fixes incl. the Chapter 3 Jason switch lock, Catering Truck and the Xbox Quick Resume framerate. Earlier: 01.002.002 on 23 Nov (US time): crash, weather, autosave, phone-call, Wanted Level, gym deadlift and fence-bag fixes"
     }
   ],
   "pageSources": [
@@ -129,7 +129,14 @@
     "https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/",
     "https://gtatown.com/garage/vehicles/typhoon-squalo",
     "https://tech.yahoo.com/gaming/articles/gta-vi-players-discover-teenage-233812306.html",
-    "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html"
+    "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+    "https://metaforge.app/gta-6/patch-notes",
+    "https://insider-gaming.com/gta-6-patch-notes/",
+    "https://www.digitalfoundry.net/news/2026/11/gta-6-patch-removes-quick-resume-unlocked-frame-rate-glitch-on-xbox",
+    "https://thegameswiki.com/gta6/wiki/mod-shops",
+    "https://thegameswiki.com/gta6/wiki/sculptures",
+    "https://gta6-japan.com/en/discoveries/jumbo-gator-hot-dog-encounter/",
+    "https://gamerant.com/gta-6-cottonmouth-lake-trailer-safe-code-location/"
   ],
   "footer": "This is a living log. Future updates should edit this same Page rather than creating a new one.",
   "currentMission": "Discharge Time",
@@ -264,12 +271,14 @@
         {
           "item": "Cottonmouth Lake trailer safe",
           "location": "44017",
-          "note": "Five-digit code on a sandbar-island trailer south of Cottonmouth Lake (one guide also says Key Lento). Code is among the postcards.",
+          "note": "Five-digit code in an abandoned trailer on the north-west side of the southern island at Cottonmouth Lake (you pass it in Search The Burned Houses). Zoom in on the photos on the trailer wall for the highlighted digits. Holds cash and the Laki Maivia Bronze card ($1,350 at a pawn shop).",
           "source": [
             "https://gtasnaps.com/all-gta-6-safe-codes-and-door-codes/",
             "GTA Snaps"
           ],
-          "thumb": "safe"
+          "thumb": "safe",
+          "img": "img/items/cottonmouth-lake-trailer.webp",
+          "imgSource": "https://gamerant.com/gta-6-cottonmouth-lake-trailer-safe-code-location/"
         },
         {
           "item": "Abandoned Site door",
@@ -2924,12 +2933,14 @@
         {
           "item": "Cottonmouth Lake trailer stash",
           "location": "Trailer on a sandbar island south of Cottonmouth Lake",
-          "note": "Five-digit safe 44017; code is on the wall among postcards.",
+          "note": "Five-digit safe 44017; the code is in the photos on the trailer wall. Holds cash and the Laki Maivia Bronze collectible card, which sells for $1,350 at a pawn shop.",
           "source": [
             "https://gtasnaps.com/all-gta-6-safe-codes-and-door-codes/",
             "GTA Snaps"
           ],
-          "thumb": "cash"
+          "thumb": "cash",
+          "img": "img/items/cottonmouth-lake-trailer.webp",
+          "imgSource": "https://gamerant.com/gta-6-cottonmouth-lake-trailer-safe-code-location/"
         },
         {
           "item": "Yasmani jewelry job pieces",
@@ -6935,12 +6946,14 @@
         {
           "item": "Sahara lawsuit random event",
           "location": "Vice City streets",
-          "note": "A Sahara (Amazon parody) truck rear-ends a car; the driver climbs back into the burning car to injure himself for a lawsuit. Helping or blackmailing him pays out later.",
+          "note": "A Sahara (Amazon parody) truck rear-ends a car; the driver climbs back into the burning car to injure himself for a lawsuit. Pull him out, take his bribe and stay close until his phone call to unlock Blackmail. Money comes by BuckMe a few in-game days later: Gfinity says $10,000 bribe or up to $18,000 blackmail; Sportskeeda says up to $37,500 in total.",
           "source": [
             "https://kotaku.com/live-updates-on-gta-6-the-biggest-launch-in-gaming-history-2000758030",
             "Kotaku"
           ],
-          "thumb": "note"
+          "thumb": "note",
+          "img": "img/items/sahara-lawsuit-random-event.webp",
+          "imgSource": "https://gta6bugs.com/easter-eggs/burned-man-sahara-crash-insurance-fraud"
         },
         {
           "item": "Cat fights back in a stolen car",
@@ -7289,6 +7302,64 @@
           "thumb": "home",
           "img": "img/items/leonida-pest-control-fumigation-house.webp",
           "imgSource": "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/"
+        },
+        {
+          "item": "Terminator 2 roses shotgun",
+          "location": "Vice City Hospital hallway during Discharge Time (end of Chapter 1)",
+          "note": "Just after a nurse stops you, a man behind her pulls a shotgun out of a long flower box, like the T-800 in Terminator 2. Kill him fast: Combat Focus kicks in as soon as the gun comes out. Sources differ on which attacker does it.",
+          "source": [
+            "https://gta6bugs.com/easter-eggs/terminator-2-roses-shotgun-discharge-time-vice-city-hospital",
+            "GTA6BUGS"
+          ],
+          "thumb": "egg",
+          "img": "img/items/terminator-2-roses-shotgun.webp",
+          "imgSource": "https://gta6bugs.com/easter-eggs/terminator-2-roses-shotgun-discharge-time-vice-city-hospital"
+        },
+        {
+          "item": "Die Hard nods in Party Hard",
+          "location": "Megamundo offices, Downtown Vice City, Party Hard (Chapter 4)",
+          "note": "Gunmen take over the Megamundo party. Lucia crawls through an air vent, complaining the whole way (Variety calls it a direct McClane reference). Leonida Players adds the shoe fight, Jason's radio and the rooftop helicopter finish.",
+          "source": [
+            "https://gta6bugs.com/easter-eggs/die-hard-party-hard-megamundo-tower-air-vent-helicopter",
+            "GTA6BUGS"
+          ],
+          "thumb": "egg",
+          "img": "img/items/die-hard-party-hard-megamundo.webp",
+          "imgSource": "https://gta6bugs.com/easter-eggs/die-hard-party-hard-megamundo-tower-air-vent-helicopter"
+        },
+        {
+          "item": "Lethal by Design: A Liberty City Memoir",
+          "location": "Round table by the sliding doors, living room of Jason's house, Peach Palm Drive, Key Lento",
+          "note": "Blue book with a pistol on the cover, a GTA IV nod. Read it for Magazines, Books & Comics credit. This copy is missable: get it before Chapter 1 ends, ideally before Tourist Trap.",
+          "source": [
+            "https://gta6bugs.com/easter-eggs/lethal-by-design-liberty-city-memoir",
+            "GTA6BUGS"
+          ],
+          "thumb": "book",
+          "img": "img/items/lethal-by-design-book.webp",
+          "imgSource": "https://gta6bugs.com/easter-eggs/lethal-by-design-liberty-city-memoir"
+        },
+        {
+          "item": "Jumbo the Gator",
+          "location": "Convenience store at Alpha Gas Station, North Gellhorn Hills, Port Gellhorn (short walk north-east of the Starlet Motel)",
+          "note": "Random event: a big alligator wanders into the store and the clerk asks you to feed him. Make a hot dog on the roller (an apple also works) and hand it over. He eats it and walks out. Any reward is unknown.",
+          "source": [
+            "https://gta6-japan.com/en/discoveries/jumbo-gator-hot-dog-encounter/",
+            "GTA VI Cheats & Guides"
+          ],
+          "thumb": "egg",
+          "img": "img/items/jumbo-the-gator.webp",
+          "imgSource": "https://gta6-japan.com/en/discoveries/jumbo-gator-hot-dog-encounter/"
+        },
+        {
+          "item": "WAiNK Sculptures (23)",
+          "location": "Progress > Collections > WAiNK Locations > Sculptures",
+          "note": "Scan with WAiNK (D-pad Up, hold R1/RB). Includes Leonida Snow (Downtown park, Mariner's Hwy and Catalan Blvd), Gimme All Your Oil (Decor District), Flam Gummies (off Panos Plaza, Bayside), a hubcap Junkyard T-Rex (Mount Kalaga), Mother Rushwood (Millport), Neptune Rises (under the Flamingo Pkwy bridge), Colossus (Peacock Bay), Blanco Memorial (Salton Memorial Island), Pixel Fountain (Tequesta), the Grand Turkey of Capri and the Monument of Leonidan Supremacy (Manifest Canyon).",
+          "source": [
+            "https://thegameswiki.com/gta6/wiki/sculptures",
+            "The Games Wiki"
+          ],
+          "thumb": "note"
         }
       ]
     },
@@ -7455,8 +7526,8 @@
         },
         {
           "item": "Wasteland Off-Road",
-          "location": "Kelly County",
-          "note": "Off-road car mod shop.",
+          "location": "North of Port Gellhorn, Kelly County",
+          "note": "Off-road car mod shop. Its bodywork includes snorkels on compatible vehicles: the Smuggler Caracara's Periscope Snorkel lets it cross deeper water.",
           "source": [
             "https://gta6pocket.com/en/mod-shops/",
             "GTA6 Pocket"
@@ -7497,7 +7568,9 @@
             "https://gta6pocket.com/en/mod-shops/",
             "GTA6 Pocket"
           ],
-          "thumb": "auto-shop"
+          "thumb": "auto-shop",
+          "img": "img/items/vice-vinyl.webp",
+          "imgSource": "https://gta6wiki.eu/map/vehicle-mod-shop/vice-vinyl/"
         },
         {
           "item": "Ledford Motorcycle Workshop",
@@ -7756,6 +7829,64 @@
             "PC Gamer"
           ],
           "thumb": "shop"
+        },
+        {
+          "item": "Lowballers Customs",
+          "location": "South Balsero, near the Salton edge, Vice City",
+          "note": "Lowrider mod shop: custom rims and interiors for classic and antique sedans.",
+          "source": [
+            "https://thegameswiki.com/gta6/wiki/mod-shops",
+            "The Games Wiki"
+          ],
+          "thumb": "auto-shop",
+          "img": "img/items/lowballers-customs.webp",
+          "imgSource": "https://gta6wiki.eu/map/vehicle-mod-shop/lowballers-customs/"
+        },
+        {
+          "item": "Stockyard Speedshop",
+          "location": "North Stockyard, near the Decor District edge, Vice City",
+          "note": "Hot rod mod shop: custom parts and old-school cosmetics.",
+          "source": [
+            "https://thegameswiki.com/gta6/wiki/mod-shops",
+            "The Games Wiki"
+          ],
+          "thumb": "auto-shop",
+          "img": "img/items/stockyard-speedshop.webp",
+          "imgSource": "https://gta6wiki.eu/map/vehicle-mod-shop/stockyard-speedshop/"
+        },
+        {
+          "item": "Two Wheel Fury Motorsport",
+          "location": "West of Southside, Vice City",
+          "note": "Sports-bike mod shop: custom bike parts and track-racing cosmetics.",
+          "source": [
+            "https://thegameswiki.com/gta6/wiki/mod-shops",
+            "The Games Wiki"
+          ],
+          "thumb": "bike-shop"
+        },
+        {
+          "item": "Rideout Customs (Ultimate Edition)",
+          "location": "Vice City, north of the Key Lento starting area",
+          "note": "Donk shop: detailed interiors, big custom rims and hi-riser builds. Ultimate Edition only; open from Chapter 1.",
+          "source": [
+            "https://thegameswiki.com/gta6/wiki/mod-shops",
+            "The Games Wiki"
+          ],
+          "thumb": "auto-shop",
+          "img": "img/items/rideout-customs.webp",
+          "imgSource": "https://gta6wiki.eu/map/vehicle-mod-shop/rideout-customs/"
+        },
+        {
+          "item": "One-Eyed Willie's Auto Shop (Ultimate Edition)",
+          "location": "North Leonard County, north of Lake Leonida",
+          "note": "Off-road mod shop known for hand-painted liveries. Ultimate Edition only; open from Chapter 1.",
+          "source": [
+            "https://thegameswiki.com/gta6/wiki/mod-shops",
+            "The Games Wiki"
+          ],
+          "thumb": "auto-shop",
+          "img": "img/items/one-eyed-willies-auto-shop.webp",
+          "imgSource": "https://gta6wiki.eu/map/vehicle-mod-shop/one-eyed-willies-auto-shop/"
         }
       ]
     },
@@ -8505,6 +8636,16 @@
             "Game Rant"
           ],
           "thumb": "optional"
+        },
+        {
+          "item": "Find a car's specialist mod shop",
+          "location": "While driving: hold D-pad Left (radio wheel), then press R3 to cycle to vehicle details",
+          "note": "The Specialist field names the mod shop type for that car. Its specialist has bodywork that other shops don't, so do bodywork there first, then get wheels, suspension and interior at other compatible shops.",
+          "source": [
+            "https://thegameswiki.com/gta6/wiki/mod-shops",
+            "The Games Wiki"
+          ],
+          "thumb": "dpad"
         }
       ],
       "steps": [
@@ -8526,7 +8667,7 @@
       "id": "glitches",
       "short": "Glitches",
       "heading": "Glitches and Bugs",
-      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (131 entries, file updated 30 Nov 2026, 12:05 PM AEST), plus extra reports found by research. Rockstar's first post-launch update, 01.002.002, came out on 23 Nov 2026 (US time) with official patch notes; see its entry below. Fixes listed there are noted on the matching bugs.",
+      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (133 entries, file updated 30 Nov 2026, 10:08 PM AEST), plus extra reports found by research. Rockstar's post-launch updates 01.002.002 (23 Nov 2026, US time) and 01.003.000 (Title Update 930.087.001, 30 Nov 2026) came with official patch notes; see their entries below. Fixes listed there are noted on the matching bugs.",
       "items": [
         {
           "item": "Prologue: Lucia falls through the map after being tased",
@@ -8872,7 +9013,7 @@
         {
           "item": "Xbox Quick Resume unlocks the framerate",
           "location": "Xbox Series X, 120Hz display, version 01.002.001",
-          "note": "Start at 60Hz, switch to 120Hz at the intro, cold-boot another game, then resume: 60+ FPS but double-speed gameplay. RockstarINTEL says 01.002.002 did not patch it.",
+          "note": "Start at 60Hz, switch to 120Hz at the intro, cold-boot another game, then resume: 60+ FPS but double-speed gameplay. 01.002.002 didn't patch it, but 01.003.000 (30 Nov) fixes 'incorrect framerate on Xbox Series X and S consoles after resuming the game', so the 30fps cap is back.",
           "source": [
             "https://wccftech.com/grand-theft-auto-vi-60-fps-xbox-series-x-glitch/",
             "Wccftech"
@@ -9044,7 +9185,7 @@
         {
           "item": "Phone apps won't open except BuckMe",
           "location": "Jason's phone, Xbox",
-          "note": "Apps show 'unavailable'; keep pressing the app until it opens.",
+          "note": "Apps show 'unavailable'; keep pressing the app until it opens. Update 01.003.000 fixes all phone apps showing as unavailable.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-apps-on-the-phone-not-working-except-buckme-256",
             "GTA6BUGS"
@@ -9074,7 +9215,7 @@
         {
           "item": "Chapter 3: Jason greyed out after Missing Persons",
           "location": "Kelly County Missing Persons case",
-          "note": "Stuck as Lucia with no mission. Load a manual save from before the final Port Gellhorn warehouse meeting. On 29 Nov (day 10) GTA6BUGS said 400 of 421 players who rated the fixes found nothing that works and 01.002.002 didn't fix it. One user says Rockstar told him a fix is coming within days; not confirmed by Rockstar.",
+          "note": "Stuck as Lucia with no mission. Fixed in update 01.003.000 (30 Nov): Rockstar lists being unable to switch characters after 'Missing Tourists' in Chapter 3, and GTA6BUGS players confirm Jason is back. If not, check you're on 01.003.000 (1.0.3.0 on Xbox), fully power the console off and on, then load the stuck save.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-chapter-3-jason-greyed-out-softlock-after-missing-persons",
             "GTA6BUGS"
@@ -9084,7 +9225,7 @@
         {
           "item": "No Raul call after Photo Shoot / Heavy Lifting",
           "location": "Chapter 4 story calls",
-          "note": "Update 01.002.002 fixes story and mission phone calls not triggering. Otherwise finish and sell all 3 Yasmani jewelry jobs and fully restart.",
+          "note": "Update 01.002.002 fixes story and mission phone calls not triggering. Otherwise finish and sell all 3 Yasmani jewelry jobs and fully restart. Players on GTA6BUGS, X and Discord say 01.003.000 still hasn't fixed it.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-chapter-4-raul-not-calling-after-heavy-lifting",
             "GTA6BUGS"
@@ -9094,7 +9235,7 @@
         {
           "item": "Fully Catered crash at the delivery cutscene",
           "location": "Fully Catered, PS5 / Xbox Series",
-          "note": "Freezes on the first frame and crashes. Load a save from before the mission was offered.",
+          "note": "Freezes on the first frame and crashes. Update 01.003.000 doesn't name it, but the first players say it's fixed after the update and a full restart (only one Fully Catered on the menu). Otherwise load a save from before the mission was offered.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-fully-catered-crash-delivery-cutscene",
             "GTA6BUGS"
@@ -9118,6 +9259,16 @@
           "source": [
             "https://rockstarintel.com/new-gta-vi-update-01-002-002-patch-notes-released/",
             "RockstarINTEL"
+          ],
+          "thumb": "glitch"
+        },
+        {
+          "item": "Official update 01.003.000 (30 Nov 2026)",
+          "location": "PS5 01.003.000 (about 1.2 GB) / Xbox 1.0.3.0 (about 2.3 GB); Title Update 930.087.001",
+          "note": "Rockstar's notes list 117 fixes in 10 sections and no new content. Named fixes: the Chapter 3 character-switch lock after 'Missing Tourists', 'Catering Truck' showing twice (reboot the game), the 'It's a Date' blip, the Xbox Quick Resume framerate, getting stuck in first person after using the phone, and BuckMe interest. Also covers crashes, black screens, stuck weather, audio, GPS, the autosave warning and missing Ultimate Edition items, plus player, partner, NPC, police, store, activity, graphics, vehicle and UI bugs.",
+          "source": [
+            "https://metaforge.app/gta-6/patch-notes",
+            "MetaForge (Rockstar notes)"
           ],
           "thumb": "glitch"
         },
@@ -9314,7 +9465,7 @@
         {
           "item": "Jason stays sweaty after the nightclub mission",
           "location": "Jason, any outfit",
-          "note": "Showers don't help; sleep 6+ hours at a safehouse or switch to Lucia and back.",
+          "note": "Showers don't help; sleep 6+ hours at a safehouse or switch to Lucia and back. Update 01.003.000 fixes the player getting stuck permanently sweaty.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-jason-wont-stop-sweating-after-the-nightclub-mission-shower-367",
             "GTA6BUGS"
@@ -9564,7 +9715,7 @@
         {
           "item": "Airport Turbulence catering-truck crash",
           "location": "Heist prep board shows the job twice",
-          "note": "Crashes with CE-108255-1; not fixed by 01.002.002. Load a save from before the job appeared.",
+          "note": "Crashes with CE-108255-1; not fixed by 01.002.002. Update 01.003.000 says rebooting the game now clears 'Catering Truck' showing twice and blocking completion, so install it and fully close the game. Otherwise load a save from before the job appeared.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-airport-turbulence-catering-truck-crash-ce-108255-1",
             "GTA6BUGS"
@@ -9874,7 +10025,7 @@
         {
           "item": "Chapter 5: wardrobe won't work after waking up",
           "location": "Chapter 5 bedroom",
-          "note": "Told to get dressed, but the wardrobe does nothing for either character.",
+          "note": "Told to get dressed, but the wardrobe does nothing for either character. Not fixed by 01.003.000: all 12 fix votes after the update say nothing worked. Don't replay or reinstall (players lost hours); keep the stuck save in its own slot.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-chapter-5-cant-get-dressed-wardrobe-softlock",
             "GTA6BUGS"
@@ -10514,7 +10665,7 @@
         {
           "item": "Phone freezes once the photo gallery is full",
           "location": "Phone gallery, 32-photo limit (PS5) #0444",
-          "note": "After the 'next photo will overwrite the oldest' notice, apps won't open and the phone won't close. Reloading the autosave fixed it; delete old photos first.",
+          "note": "After the 'next photo will overwrite the oldest' notice, apps won't open and the phone won't close. Reloading the autosave fixed it; delete old photos first. Update 01.003.000 fixes the gallery showing as full in the Camera app.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-phone-stuck-after-the-photo-gallery-fills-up-apps-wont-open-444",
             "GTA6BUGS"
@@ -10714,7 +10865,7 @@
         {
           "item": "Blurrier graphics since update 01.002.002",
           "location": "PS5, PS5 Pro and Xbox Series X|S since 23 Nov (US time)",
-          "note": "Players report blurrier textures, more pop-in and stronger depth of field; Rockstar hasn't commented. A full console restart (not Rest Mode/Quick Resume) or toggling HDR helped some.",
+          "note": "Players report blurrier textures, more pop-in and stronger depth of field. Update 01.003.000 lists fixes for blurry road textures, other textures, low-detail vehicles, shadows and grass/water pop-in. Still soft? Fully close the game once and check PS5 resolution/HDR settings.",
           "source": [
             "https://gta6bugs.com/news/gta-6-graphics-downgrade-after-update-01-002-002",
             "GTA6BUGS"
@@ -10776,7 +10927,7 @@
         {
           "item": "Stunt jumps stop counting (AudaCity Stunts stuck)",
           "location": "Anywhere on the map, Xbox Series X|S",
-          "note": "No stunt registers, so the AudaCity Stunts jobs can't progress. Restarting and older saves didn't help; no fix yet.",
+          "note": "No stunt registers, so the AudaCity Stunts jobs can't progress. Restarting and older saves didn't help. Update 01.003.000 fixes stunt jumps registering incorrectly and blocking the all-jumps reward.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-stunt-jumps-not-counting-cant-progress-audacity-stunts-467",
             "GTA6BUGS"
@@ -10796,7 +10947,7 @@
         {
           "item": "Cartel Heist: your own guns don't come with you",
           "location": "The Cartel Heist (replay), PS5",
-          "note": "Weapons you had equipped in the planning room vanished when the heist started. Try putting them in your loadout (car trunk or Ammu-Nation locker) before the briefing. No patch yet.",
+          "note": "Weapons you had equipped in the planning room vanished when the heist started. Update 01.003.000 fixes not being able to take custom weapons into missions; before that, putting them in your loadout (car trunk or Ammu-Nation locker) before the briefing was the workaround.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-cartel-heist-your-custom-weapons-dont-carry-into-the-heist-471",
             "GTA6BUGS"
@@ -10832,6 +10983,126 @@
             "GTA6BUGS"
           ],
           "thumb": "plate"
+        },
+        {
+          "item": "Psychedelic screen after 01.003.000",
+          "location": "Game startup, Xbox Series X|S, since 30 Nov",
+          "note": "Loading art melts into swirling rainbow and chrome artifacts. First report, a few hours after the update. A full console power cycle worked for one player; turning HDR/VRR off and skipping Quick Resume are other things to try.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-screen-looks-psychedelic-after-update-01003000-graphics-481",
+            "GTA6BUGS"
+          ],
+          "thumb": "texture"
+        },
+        {
+          "item": "Can't pay Wyman $1,500 (Transgressor never built)",
+          "location": "Wyman's Cars, after the last wreck scan; PS5 / Xbox",
+          "note": "The BuckMe labour payment won't go through even with enough money, still after 01.003.000. Try paying from Wyman's payment request (his text or BuckMe > Payment Requests) and check the money is in BuckMe, not cash. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-cant-pay-wyman-dollar1500-in-buckme-so-the-transgressor-never-483",
+            "GTA6BUGS"
+          ],
+          "thumb": "stuck"
+        },
+        {
+          "item": "Car vanishes or is impounded while you drive it",
+          "location": "After a police chase while the search area is still red, PS5",
+          "note": "The car disappears under you and shows as impounded, as if you'd left it at the scene. Get it back from the impound lot. One report, with video.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-car-disappears-or-gets-impounded-while-youre-driving-it-after-a-482",
+            "GTA6BUGS"
+          ],
+          "thumb": "despawn"
+        },
+        {
+          "item": "Ride or Die: Dre'Quan never calls",
+          "location": "Chapter 3, Xbox Series X|S",
+          "note": "The mission doesn't start and calling him doesn't help. Finish other open story tasks first and check you're on the right character. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-ride-or-die-drequan-wont-call-even-when-you-call-him-480",
+            "GTA6BUGS"
+          ],
+          "thumb": "softlock"
+        },
+        {
+          "item": "Yasmani's jewelry jobs missing from Story Recap",
+          "location": "Progress > Story Recap > Chapter 3, PS5",
+          "note": "All three jobs done and Credit Check started, but the jobs aren't listed. The story carries on, so it's only the list. Update 01.003.000 fixes Progress Menu entries not updating; untested for this one.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-yasmanis-jewelry-jobs-missing-from-story-recap-after-you-finish-it-478",
+            "GTA6BUGS"
+          ],
+          "thumb": "glitch"
+        },
+        {
+          "item": "Explosive collar comes back on Jason",
+          "location": "After the Hyde Island hunt, PS5",
+          "note": "The collar reappears after sleeping and putting the same clothes back on; it seems saved with that outfit. Wear a different outfit and save it. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-explosive-collar-comes-back-on-jason-after-the-hyde-island-hunt-477",
+            "GTA6BUGS"
+          ],
+          "thumb": "glitch"
+        },
+        {
+          "item": "Find the Mysterious Location stays unfinished",
+          "location": "End of the alien activity, PS5 / Xbox",
+          "note": "If the UFO kills you along with the agents, it stays on your Exploration list for good but the compound counts it as done. Load a save from before the activity. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-find-the-mysterious-location-stays-unfinished-if-the-ufo-kills-you-476",
+            "GTA6BUGS"
+          ],
+          "thumb": "ufo"
+        },
+        {
+          "item": "Finbuster event: can't grab the Finbuster",
+          "location": "Finbuster fishing random event, PS5",
+          "note": "The grab prompt does nothing, the gadget sinks out of reach and the coast guard turns hostile. Get away clean; random events come back. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-finbuster-fishing-event-cant-grab-the-finbuster-coast-guard-475",
+            "GTA6BUGS"
+          ],
+          "thumb": "fishing"
+        },
+        {
+          "item": "Lucia's Focus bar shorter than her Focus level",
+          "location": "After levelling Focus to 4 at the shooting range and loading a save, PS5",
+          "note": "Stats say level 4 but the bar is as long as level 3; meditation didn't change it. Similar to Jason's stamina bar bug. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-lucias-focus-bar-shorter-than-her-focus-level-after-loading-a-save-474",
+            "GTA6BUGS"
+          ],
+          "thumb": "focus"
+        },
+        {
+          "item": "Prologue prison has no lights",
+          "location": "New game started from the pause menu with another save in progress, Xbox",
+          "note": "Halls are pitch black apart from window light; the mission still works. Quit to the main menu and start the new game from there. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-prison-lights-are-off-in-the-prologue-when-you-start-a-new-game-485",
+            "GTA6BUGS"
+          ],
+          "thumb": "texture"
+        },
+        {
+          "item": "La Perle Parking Lot stunt jump #65 blocked",
+          "location": "After the AudaCity missions, La Perle, PS5 / Xbox",
+          "note": "AudaCity construction fences in the ramp, so you can't reach 130/130. Try the ramp from another side on a motorbike. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-la-perle-parking-lot-stunt-jump-65-blocked-by-audacity-484",
+            "GTA6BUGS"
+          ],
+          "thumb": "stuck"
+        },
+        {
+          "item": "Boobie Time: objective vanishes at the smoke shop",
+          "location": "Boobie Time (Chapter 3), PS5",
+          "note": "On arrival the objective disappears: you can't get out, or Boobie stays in the car and the shop won't open. Restart from the last checkpoint and stop right on the marker. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-boobie-time-objective-disappears-at-the-smoke-shop-boobie-wont-473",
+            "GTA6BUGS"
+          ],
+          "thumb": "softlock"
         }
       ]
     }
