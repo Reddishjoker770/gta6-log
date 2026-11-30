@@ -1,6 +1,6 @@
 {
   "title": "GTA 6 Running Log",
-  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 30 Nov 2026, 8:15 AM AEST.",
+  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 30 Nov 2026, 3:15 PM AEST.",
   "calloutLead": "How to read this log",
   "calloutBody": "Items marked Our chats came from Tyas in this conversation and are listed exactly as given. Items with a link were added from post-launch guides and should be treated as community-sourced until confirmed in-game. Ordinary store-robbery keypad codes are randomised and are not listed. This page was built as the first research update on 21 Nov 2026, Australia/Brisbane.",
   "properties": [
@@ -10,7 +10,7 @@
     },
     {
       "label": "Last updated",
-      "value": "30 Nov 2026, 8:15 AM AEST"
+      "value": "30 Nov 2026, 3:15 PM AEST"
     },
     {
       "label": "Official patches",
@@ -120,7 +120,16 @@
     "https://gta6bugs.com/bugs/gta-6-cartel-heist-your-custom-weapons-dont-carry-into-the-heist-471",
     "https://gta6bugs.com/bugs/gta-6-crouch-not-working-cant-crouch-with-any-control-setting-470",
     "https://gta6bugs.com/bugs/gta-6-steering-wheel-option-missing-from-the-mod-shop-interior-menu-472",
-    "https://gta6bugs.com/bugs/gta-6-license-plate-changes-to-bob-ru-registered-car"
+    "https://gta6bugs.com/bugs/gta-6-license-plate-changes-to-bob-ru-registered-car",
+    "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/",
+    "https://gamerant.com/gta-6-what-to-spend-money-on/",
+    "https://gamerant.com/gta-6-100-percent-checklist/",
+    "https://gamerant.com/gta-6-important-chapter-5-objectives/",
+    "https://game-checklists.com/gta6/guides/missables/",
+    "https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/",
+    "https://gtatown.com/garage/vehicles/typhoon-squalo",
+    "https://tech.yahoo.com/gaming/articles/gta-vi-players-discover-teenage-233812306.html",
+    "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html"
   ],
   "footer": "This is a living log. Future updates should edit this same Page rather than creating a new one.",
   "currentMission": "Discharge Time",
@@ -1608,7 +1617,9 @@
             "https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/",
             "KeenGamer"
           ],
-          "thumb": "launcher"
+          "thumb": "launcher",
+          "img": "img/items/hauners-h-at.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/rpg-rocket-launcher"
         },
         {
           "item": "Assassin Nipper .38",
@@ -2134,7 +2145,9 @@
             "https://gta6bugs.com/codes/presidents-bunker-safe-code",
             "GTA6BUGS"
           ],
-          "thumb": "pistol"
+          "thumb": "pistol",
+          "img": "img/items/russos-1922.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/russos-1992"
         },
         {
           "item": "Pete's KZ-59",
@@ -2612,7 +2625,9 @@
             "https://screenrant.com/gta-6-unique-weapons-locations/",
             "Screen Rant"
           ],
-          "thumb": "pistol"
+          "thumb": "pistol",
+          "img": "img/items/gils-kalinga.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/gils-kalinga-50"
         },
         {
           "item": "Bae-Luxe's Bat",
@@ -2706,7 +2721,9 @@
             "https://gta6-japan.com/en/guides/free-hauners-h-at-brooks-boatworks-key-lento/",
             "GTA6 Japan"
           ],
-          "thumb": "launcher"
+          "thumb": "launcher",
+          "img": "img/items/hauners-h-at.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/rpg-rocket-launcher"
         },
         {
           "item": "Hauners H-AT (Brooks Boatworks)",
@@ -2716,7 +2733,9 @@
             "https://gta6-japan.com/en/guides/free-hauners-h-at-brooks-boatworks-key-lento/",
             "GTA6 Japan"
           ],
-          "thumb": "launcher"
+          "thumb": "launcher",
+          "img": "img/items/hauners-h-at.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/rpg-rocket-launcher"
         },
         {
           "item": "Furry DW-9",
@@ -2825,6 +2844,18 @@
           "thumb": "smg",
           "img": "img/items/pocketblast-dsg.webp",
           "imgSource": "https://www.gtabase.com/gta-6/weapons/pocketblast-dsg"
+        },
+        {
+          "item": "Monty's 1922",
+          "location": "Photo room floor during The Missing Link (Chapter 3 story mission)",
+          "note": "Gold unique pistol. After you knock Monty out and beat the first attacker, go back into the photo room and pick it up from the floor beside him. Missable: you can't return once the mission ends.",
+          "source": [
+            "https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/",
+            "VGC"
+          ],
+          "thumb": "pistol",
+          "img": "img/items/montys-1922.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/weapons/montys-1992"
         }
       ]
     },
@@ -3131,6 +3162,16 @@
             "GTA6 House"
           ],
           "thumb": "watch"
+        },
+        {
+          "item": "Red drug bag in Bricked Up ($3,500)",
+          "location": "End of the table in the first room of the apartment, during Bricked Up (Chapter 3)",
+          "note": "Take it before you leave the apartment, or the $3,500 payment for it is lost.",
+          "source": [
+            "https://game-checklists.com/gta6/guides/missables/",
+            "Game Checklists"
+          ],
+          "thumb": "cash"
         }
       ]
     },
@@ -4780,6 +4821,18 @@
             "VGC"
           ],
           "thumb": "truck"
+        },
+        {
+          "item": "Shitzu Typhoon Squalo (Ultimate Edition)",
+          "location": "Canal dock, south Washington Beach, by the Y Hotel (Map > Index > Personal)",
+          "note": "Pink-and-blue Squalo speedboat with a crate of explosive weapons on board. Ultimate Edition only, and only during Chapter 4: take it before the last Chapter 4 mission.",
+          "source": [
+            "https://gtatown.com/garage/vehicles/typhoon-squalo",
+            "GTA Town"
+          ],
+          "thumb": "driving",
+          "img": "img/items/shitzu-typhoon-squalo.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/vehicles/typhoon-squalo"
         }
       ]
     },
@@ -6035,7 +6088,9 @@
             "https://openleonida.com/guides/gta-vi-easter-eggs-secrets/",
             "openleonida"
           ],
-          "thumb": "note"
+          "thumb": "note",
+          "img": "img/items/fingerpost-liberty-city.webp",
+          "imgSource": "https://gta6wiki.eu/map/waink-curiosity/fingerpost/"
         },
         {
           "item": "Marbelle Hotel (Silent Hill)",
@@ -6463,7 +6518,9 @@
             "https://gta6map.city/secrets/capri-fountain-of-youth/",
             "GTA6 Map City"
           ],
-          "thumb": "egg"
+          "thumb": "egg",
+          "img": "img/items/fountain-of-youth.webp",
+          "imgSource": "https://gamerant.com/gta-6-where-find-fountain-of-youth-location/"
         },
         {
           "item": "Gellhorn Fun Fair memorials",
@@ -6668,7 +6725,7 @@
         {
           "item": "Intriguing Substance (green ooze)",
           "location": "Pumping station by Lake Tallaloko, north of Millport; under the stairs to the sewer access",
-          "note": "WAiNK Curiosity: green ooze, a bright green channel and fly-covered pizzas. Reads like a Ninja Turtles nod; unconfirmed.",
+          "note": "WAiNK Curiosity: green ooze, a bright green channel and fly-covered pizzas. Come after 22:00 and four turtles and a rat sit by the pizza boxes, so it's a Teenage Mutant Ninja Turtles nod (clip by @xGarbett, reported by Complex).",
           "source": [
             "https://gta6bugs.com/easter-eggs/intriguing-substance-green-ooze",
             "GTA6BUGS"
@@ -7208,6 +7265,30 @@
           "thumb": "home",
           "img": "img/items/vercetti-estate.webp",
           "imgSource": "https://www.gtaboom.com/how-to-find-the-vercetti-estate-in-gta-6-a2d6"
+        },
+        {
+          "item": "Breaking Bad pizza on the roof",
+          "location": "Green house on the arched road west of the Gun Store, western Ambrosia",
+          "note": "Pizza on the left side of the roof, like Walter White's pizza throw. Open any time after the prologue. Locals sitting outside may confront you for trespassing.",
+          "source": [
+            "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/",
+            "Game Rant"
+          ],
+          "thumb": "egg",
+          "img": "img/items/breaking-bad-pizza-roof.webp",
+          "imgSource": "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/"
+        },
+        {
+          "item": "Leonida Pest Control fumigation house",
+          "location": "Eastern side of Capri, west of North Mariana County",
+          "note": "House under a fumigation tent with a 'Leonida Pest Control' sign, a nod to Breaking Bad's fumigation cook houses. Nothing to interact with.",
+          "source": [
+            "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/",
+            "Game Rant"
+          ],
+          "thumb": "home",
+          "img": "img/items/leonida-pest-control-fumigation-house.webp",
+          "imgSource": "https://gamerant.com/gta-6-where-find-breaking-bad-easter-eggs-location/"
         }
       ]
     },
@@ -7649,7 +7730,7 @@
         {
           "item": "Tattoo parlours (11)",
           "location": "Blood Sugar (Ambrosia), Freedom (Port Gellhorn), Electric Fang (Stockyard), Twa Ponya and Inkomplete (La Perle), Black Spot (Ocean Beach), Cross My Heart (Crosstown), Hyper Ink (Rockridge), Dominion Ink (Downtown), Layin' Ink (Hamlet), The Inked Mermaid (Key Lento)",
-          "note": "Open 24 hours. Find them on the map index (D-pad Right, shirt icon, Style > Tattoos). Electric Fang is Ultimate Edition only.",
+          "note": "Open 24 hours. Find them on the map index (D-pad Right, shirt icon, Style > Tattoos). Electric Fang is Ultimate Edition only. They also do piercings (ears, eyebrow, nose) and grillz, from just over $1,000 to over $20,000.",
           "source": [
             "https://totalgta.com/gta-6-tattoo-parlour-and-hair-salon-locations/",
             "TotalGTA"
@@ -8354,6 +8435,76 @@
             "GamesRadar"
           ],
           "thumb": "dpad"
+        },
+        {
+          "item": "Scooter Bros Premium",
+          "location": "Scooter Bros app, one-time $12,000",
+          "note": "Daily credits for free vehicle deliveries or repairs: 3 a day, 5 with GTA+. The app also gets cars out of the impound for an extra fee.",
+          "source": [
+            "https://gamerant.com/gta-6-what-to-spend-money-on/",
+            "Game Rant"
+          ],
+          "thumb": "car"
+        },
+        {
+          "item": "Garages and owned-vehicle limit",
+          "location": "8 garages to buy",
+          "note": "Buying garages raises how many vehicles you can own: up to 20 once your garage space is maxed out in Chapter 5.",
+          "source": [
+            "https://gamerant.com/gta-6-what-to-spend-money-on/",
+            "Game Rant"
+          ],
+          "thumb": "car"
+        },
+        {
+          "item": "BuckMe Family Savings ($2 million)",
+          "location": "BuckMe app, Family Savings account",
+          "note": "The biggest money sink. Saving the full $2 million is one of the things that shapes the ending. You can put off the Meet Abe prompt in Chapter 5 until you have it.",
+          "source": [
+            "https://gamerant.com/gta-6-important-chapter-5-objectives/",
+            "Game Rant"
+          ],
+          "thumb": "cash"
+        },
+        {
+          "item": "Hourglass side missions expire",
+          "location": "Optional missions with an hourglass icon",
+          "note": "They fail after a while, so start them as soon as they appear. Race Against Yago (Chapter 3) is one: missing it can lock Yago's missions and the Strangers & Freaks trophy.",
+          "source": [
+            "https://game-checklists.com/gta6/guides/missables/",
+            "Game Checklists"
+          ],
+          "thumb": "optional"
+        },
+        {
+          "item": "Before Checking Out (end of Chapter 2)",
+          "location": "Port Gellhorn, Chapter 2",
+          "note": "Go in with $15,000 or more. Beat the Delights Cabaret pool player first. Pay Linda's overdue motel rent ($900) to get Lucia's necklace back. Grab the Starlet Motel cards, because the motel stops being a safehouse afterwards.",
+          "source": [
+            "https://game-checklists.com/gta6/guides/missables/",
+            "Game Checklists"
+          ],
+          "thumb": "optional"
+        },
+        {
+          "item": "Before the Cartel Heist (end of Chapter 3)",
+          "location": "Chapter 3; pick Hang Out, not Go Now, at the end of the heist if anything is left",
+          "note": "Do Race Against Yago, the Halifax statue call, Monty's 1922, the Del Rio Boulevard Growler garage and the Bricked Up drug bag. Also take the Passion B.C. and Two Pricks in the Bush magazines from Bayside Apartment 201.",
+          "source": [
+            "https://game-checklists.com/gta6/guides/missables/",
+            "Game Checklists"
+          ],
+          "thumb": "optional"
+        },
+        {
+          "item": "100% completion (A Long Road)",
+          "location": "Map > Progress",
+          "note": "Over 36 tasks, including 100 optional missions, 39 Illegal Operations, 22 banks, 50 stick ups, 15 card sets, 100 WAiNK scans, 100 Cocaine Flamingos, 90 basketball hoops, 300 stunts, 200 vehicles and 100 animals.",
+          "source": [
+            "https://gamerant.com/gta-6-100-percent-checklist/",
+            "Game Rant"
+          ],
+          "thumb": "optional"
         }
       ],
       "steps": [
@@ -8375,7 +8526,7 @@
       "id": "glitches",
       "short": "Glitches",
       "heading": "Glitches and Bugs",
-      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (129 entries, file updated 29 Nov 2026, 10:02 PM AEST), plus extra reports found by research. Rockstar's first post-launch update, 01.002.002, came out on 23 Nov 2026 (US time) with official patch notes; see its entry below. Fixes listed there are noted on the matching bugs.",
+      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (131 entries, file updated 30 Nov 2026, 12:05 PM AEST), plus extra reports found by research. Rockstar's first post-launch update, 01.002.002, came out on 23 Nov 2026 (US time) with official patch notes; see its entry below. Fixes listed there are noted on the matching bugs.",
       "items": [
         {
           "item": "Prologue: Lucia falls through the map after being tased",
@@ -8671,7 +8822,7 @@
         {
           "item": "PS5 CE-108255-1 crash in the prologue",
           "location": "Prologue, PS5",
-          "note": "Crash with that error code. GamesRadar suggests updating the game; no official Rockstar notes.",
+          "note": "Crash with that error code. GamesRadar suggests updating the game. Sony has acknowledged the error and says it's investigating; 01.002.002 didn't fix it. Sony India refunded one player whose crashes kept happening, treating the game as faulty. No official Rockstar notes.",
           "source": [
             "https://www.gamesradar.com/games/grand-theft-auto/ps5-error-ce-108255-1-is-ruining-gta-6-for-some-players-and-rockstar-and-sony-arent-very-helpful-try-updating-your-game/",
             "GamesRadar"
