@@ -1,6 +1,6 @@
 {
   "title": "GTA 6 Running Log",
-  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 1 Dec 2026, 3:07 PM AEST.",
+  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 2 Dec 2026, 8:13 AM AEST.",
   "calloutLead": "How to read this log",
   "calloutBody": "Items marked Our chats came from Tyas in this conversation and are listed exactly as given. Items with a link were added from post-launch guides and should be treated as community-sourced until confirmed in-game. Ordinary store-robbery keypad codes are randomised and are not listed. This page was built as the first research update on 21 Nov 2026, Australia/Brisbane.",
   "properties": [
@@ -10,7 +10,7 @@
     },
     {
       "label": "Last updated",
-      "value": "1 Dec 2026, 3:07 PM AEST"
+      "value": "2 Dec 2026, 8:13 AM AEST"
     },
     {
       "label": "Official patches",
@@ -142,7 +142,18 @@
     "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
     "https://www.polygon.com/gta-6-advanced-trackers-how-to-disable-deactivate/",
     "https://www.dexerto.com/gta/asmongold-responds-after-gta-6-players-find-him-on-wanted-poster-3432197/",
-    "https://gtafieldguide.com/discoveries/low-point-nipper-38-lucia-prologue-gun-little-cuba/"
+    "https://gtafieldguide.com/discoveries/low-point-nipper-38-lucia-prologue-gun-little-cuba/",
+    "https://vicepulse.org/gta-6/money/safe-codes",
+    "https://www.indiatimes.com/game-guides/new-hidden-car-locations-in-gta-6-from-caliente-picador-to-infernus-classic-heres-how-to-find-these-secret-spots/articleshow/136317416.html",
+    "https://www.vice.com/en/article/gta-6-jasons-vapid-ganado-after-chapter-1/",
+    "https://gamerant.com/gta-6-how-get-back-jason-car-vapid-ganado-after-chapter-1/",
+    "https://gamerant.com/gta-6-keep-helicopters-helipad-location/",
+    "https://insider-gaming.com/how-to-find-the-benefactor-red-queen-dubsta-in-gta-6-blinged-up-vehicle-locations/",
+    "https://insider-gaming.com/how-to-find-the-gold-benefactor-gilded-dubsta-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/driscoll-tower/",
+    "https://vicecitydb.org/easter-eggs/giant-sperm-whale",
+    "https://gta6hintbook.com/secrets/tootsie-talking-cow/",
+    "https://vicecitytimes.com/news/gta-6-money-glitch-still-works-after-patch/"
   ],
   "footer": "This is a living log. Future updates should edit this same Page rather than creating a new one.",
   "currentMission": "Discharge Time",
@@ -245,7 +256,7 @@
         {
           "item": "Richardson Jewelry safe",
           "location": "6815",
-          "note": "Downtown Vice City, northeast corner of the middle room. Diamond ring.",
+          "note": "Downtown Vice City, northeast corner of the middle room. Diamond ring. Another clip shows 6912 on the back-room sticky note, so the code probably changes per game. For a 0-star job: Snap Gun on the back-alley door, switch off the alarm panel, then destroy the tapes.",
           "source": [
             "https://gtasnaps.com/all-gta-6-safe-codes-and-door-codes/",
             "GTA Snaps"
@@ -691,7 +702,7 @@
         {
           "item": "Belpoint Shipwreck safe",
           "location": "4242",
-          "note": "Shipwreck on Belpoint Island, west of Capri; cash. GTABase instead gives 4242 for a Room 115 safe in Ambrosia, so treat as unconfirmed.",
+          "note": "Shipwreck on Belpoint Island, west of Capri; cash. GTABase instead gives 4242 for a Room 115 safe in Ambrosia, so treat as unconfirmed. VicePulse (from a YouTube clip) lists 731997 for a safe inside Belpoint's beached ship that holds a luxury watch.",
           "source": [
             "https://gamerant.com/gta-6-safe-codes-keypad-combinations-door-passwords-list/",
             "Game Rant"
@@ -1426,8 +1437,8 @@
         },
         {
           "item": "Big Day Motel room 115 safe",
-          "location": "4242 (as heard in one clip)",
-          "note": "Room 115, Big Day Motel on US-35 north of Ambrosia. The man in the bathtub mumbles the code; the safe holds cash and a sports card.",
+          "location": "444242 (one earlier clip sounded like 4242)",
+          "note": "Room 115, Big Day Motel on US-35 north of Ambrosia. The man in the bathtub mumbles the code. VicePulse's clip shows 444242 opening this Titan Vault safe: cash and a Quinton collectible card.",
           "source": [
             "https://leonidaplayers.com/guides/gta-6-big-day-motel-room-115-switch-pistol-safe-code-shiesty-mask",
             "Leonida Players"
@@ -1489,6 +1500,56 @@
             "GTA BOOM"
           ],
           "thumb": "door"
+        },
+        {
+          "item": "Blanc & Giroux back-office safe",
+          "location": "2957",
+          "note": "Decor District, Vice City: upstairs back office. Precious jewelry, cash and a clutch bag. Shown in two separate YouTube clips. Jewellery-store safe codes seem to change between games (Richardson Jewelry shows up as both 6815 and 6912), so check the note in the store if it fails.",
+          "source": [
+            "https://vicepulse.org/gta-6/money/safe-codes",
+            "VicePulse"
+          ],
+          "thumb": "safe"
+        },
+        {
+          "item": "Roval Jewelry back-office safe",
+          "location": "2146",
+          "note": "Decor District, Vice City. Precious jewelry and cash. One YouTube clip. Jewellery-store safe codes seem to change between games (Richardson Jewelry shows up as both 6815 and 6912), so check the note in the store if it fails.",
+          "source": [
+            "https://vicepulse.org/gta-6/money/safe-codes",
+            "VicePulse"
+          ],
+          "thumb": "safe"
+        },
+        {
+          "item": "ICEGEM back-office safe",
+          "location": "6727",
+          "note": "ICEGEM in O. Gemstone Plaza, Downtown Vice City. Cash and precious jewelry. One YouTube clip. Jewellery-store safe codes seem to change between games (Richardson Jewelry shows up as both 6815 and 6912), so check the note in the store if it fails.",
+          "source": [
+            "https://vicepulse.org/gta-6/money/safe-codes",
+            "VicePulse"
+          ],
+          "thumb": "safe"
+        },
+        {
+          "item": "Legendary Custom Jewelry safe",
+          "location": "9357",
+          "note": "Back room; the code is on a green sticky note on the wall notice board. Jewelry and cash. One YouTube clip. Jewellery-store safe codes seem to change between games (Richardson Jewelry shows up as both 6815 and 6912), so check the note in the store if it fails.",
+          "source": [
+            "https://vicepulse.org/gta-6/money/safe-codes",
+            "VicePulse"
+          ],
+          "thumb": "safe"
+        },
+        {
+          "item": "Watson Bay Slamvan warehouse safe",
+          "location": "0135",
+          "note": "Same Watson Bay warehouse as the Vapid Rocket Slamvan (see Vehicle Locations); jewellery is in there too.",
+          "source": [
+            "https://www.indiatimes.com/game-guides/new-hidden-car-locations-in-gta-6-from-caliente-picador-to-infernus-classic-heres-how-to-find-these-secret-spots/articleshow/136317416.html",
+            "Indiatimes"
+          ],
+          "thumb": "safe"
         }
       ]
     },
@@ -2883,6 +2944,16 @@
           "thumb": "pistol",
           "img": "img/items/low-point-nipper-38.webp",
           "imgSource": "https://www.gtaboom.com/how-to-get-lucias-prologue-gun-in-gta-6-the-low-point-nipper-38-afe5"
+        },
+        {
+          "item": "Brian's 1922",
+          "location": "Small office behind Jason's Ganado in McClane Garage (Brian's garage), East Hamlet, next to Big Shots; post-game",
+          "note": "Unique pistol you can pick up after finishing Chapter 5, when you go back for Jason's Ganado.",
+          "source": [
+            "https://gamerant.com/gta-6-how-get-back-jason-car-vapid-ganado-after-chapter-1/",
+            "Game Rant"
+          ],
+          "thumb": "pistol"
         }
       ]
     },
@@ -4864,6 +4935,90 @@
           "thumb": "driving",
           "img": "img/items/shitzu-typhoon-squalo.webp",
           "imgSource": "https://www.gtabase.com/gta-6/vehicles/typhoon-squalo"
+        },
+        {
+          "item": "Jason's Vapid Ganado (post-game)",
+          "location": "McClane Garage (Brian's garage), East Hamlet, next to Big Shots just off Palmetto Avenue; only after Chapter 5",
+          "note": "Open the garage door at the back: Jason's car is back with all his Chapter 1 mods and goes straight into your vehicle list. Get in as Jason, since whoever gets in first owns it. The garage becomes a free property.",
+          "source": [
+            "https://www.vice.com/en/article/gta-6-jasons-vapid-ganado-after-chapter-1/",
+            "VICE"
+          ],
+          "thumb": "car",
+          "img": "img/items/jasons-vapid-ganado-postgame.webp",
+          "imgSource": "https://gamerant.com/gta-6-how-get-back-jason-car-vapid-ganado-after-chapter-1/"
+        },
+        {
+          "item": "Giorgio's Buckingham Maverick",
+          "location": "Helipad on the roof of Pegassi Residences, Tequesta Retreat, Vice City (the Chapter 5 penthouse)",
+          "note": "Your own helicopter, unlocked with the penthouse after Operation Savage Glory. It respawns on the pad if you crash it or leave it somewhere, but the pad won't keep any other helicopter.",
+          "source": [
+            "https://gamerant.com/gta-6-keep-helicopters-helipad-location/",
+            "Game Rant"
+          ],
+          "thumb": "driving",
+          "img": "img/items/giorgios-buckingham-maverick.webp",
+          "imgSource": "https://gamerant.com/gta-6-keep-helicopters-helipad-location/"
+        },
+        {
+          "item": "Classique Rampant Stallion",
+          "location": "Garage in Sabal Palms, Waning Sands, Leonard County (near Fairview Drive)",
+          "note": "One-off Hot Rods standout. Get in by the small side door beside the cart and hotwire it. It has an alarm and a tracker, and the owner may turn up.",
+          "source": [
+            "https://www.indiatimes.com/game-guides/new-hidden-car-locations-in-gta-6-from-caliente-picador-to-infernus-classic-heres-how-to-find-these-secret-spots/articleshow/136317416.html",
+            "Indiatimes"
+          ],
+          "thumb": "muscle",
+          "img": "img/items/classique-rampant-stallion.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/vehicles/rampant-stallion"
+        },
+        {
+          "item": "Albany Cotton Candy Devanity",
+          "location": "Garage of the pink flamingo mansion on the small island just north of Flamingo Island, Waning Sands",
+          "note": "Pink '59 Devanity standout. Sneak past the woman in the backyard and the guards, use the unlocked side door, Slim Jim the car, then open the garage door.",
+          "source": [
+            "https://www.indiatimes.com/game-guides/new-hidden-car-locations-in-gta-6-from-caliente-picador-to-infernus-classic-heres-how-to-find-these-secret-spots/articleshow/136317416.html",
+            "Indiatimes"
+          ],
+          "thumb": "car",
+          "img": "img/items/albany-cotton-candy-devanity.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/vehicles/cotton-candy-devanity"
+        },
+        {
+          "item": "Vapid Rocket Slamvan",
+          "location": "Warehouse in Watson Bay",
+          "note": "Hot Rods standout. Go at night, disable the alarm and stay out of the cameras; a Slim Jim keeps it quiet. Safe 0135 and jewellery in the same warehouse.",
+          "source": [
+            "https://www.indiatimes.com/game-guides/new-hidden-car-locations-in-gta-6-from-caliente-picador-to-infernus-classic-heres-how-to-find-these-secret-spots/articleshow/136317416.html",
+            "Indiatimes"
+          ],
+          "thumb": "truck",
+          "img": "img/items/vapid-rocket-slamvan.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/vehicles/rocket-slamvan"
+        },
+        {
+          "item": "Benefactor Red Queen Dubsta",
+          "location": "Garage at the big cream mansion in Leaf Links (between Vice Beach and Vice City)",
+          "note": "Gold Dubsta with a red top, needed for the Blinged Out challenge. Go through the gate, keep right down the small ramp and the garage door is on your left. Needs the Key Cloner; no advanced tracker. People on the grounds may call the police.",
+          "source": [
+            "https://insider-gaming.com/how-to-find-the-benefactor-red-queen-dubsta-in-gta-6-blinged-up-vehicle-locations/",
+            "Insider Gaming"
+          ],
+          "thumb": "suv",
+          "img": "img/items/benefactor-red-queen-dubsta.webp",
+          "imgSource": "https://www.gtabase.com/gta-6/vehicles/red-queen-dubsta"
+        },
+        {
+          "item": "Benefactor Gilded Dubsta",
+          "location": "Mansion garage on Starfish Island, between Vice City and Vice Beach",
+          "note": "Solid-gold Dubsta for the Blinged Up set. Jump the fence and go to the garage on the left side of the lake (not the first building). Needs the Key Cloner; before Chapter 3 is done, watch for island security (Insider Gaming suggests arriving by boat).",
+          "source": [
+            "https://insider-gaming.com/how-to-find-the-gold-benefactor-gilded-dubsta-in-gta-6/",
+            "Insider Gaming"
+          ],
+          "thumb": "suv",
+          "img": "img/items/benefactor-gilded-dubsta.webp",
+          "imgSource": "https://insider-gaming.com/how-to-find-the-gold-benefactor-gilded-dubsta-in-gta-6/"
         }
       ]
     },
@@ -6621,8 +6776,8 @@
         },
         {
           "item": "Talking cow",
-          "location": "Random countryside encounter with a farmer",
-          "note": "Lucia hears the escaped cow beg to be saved; return her or let her run.",
+          "location": "Roadside by the Howe Dairy sign west of Ambrosia, Kelly County (one-time encounter)",
+          "note": "Help the farmer find Tootsie, his pageant cow: follow the moos into the field across the road, calm and pet her and she says 'Save me'. Set her free (she runs off and the farmer gets angry) or load her into the trailer for $1,000.",
           "source": [
             "https://gta6map.city/secrets/talking-cow-save-me-encounter/",
             "GTA6 Map City"
@@ -7542,6 +7697,40 @@
           "source": [
             "https://www.dexerto.com/gta/asmongold-responds-after-gta-6-players-find-him-on-wanted-poster-3432197/",
             "Dexerto"
+          ],
+          "thumb": "note"
+        },
+        {
+          "item": "Driscoll Tower rooftop",
+          "location": "Driscoll Tower, Downtown Vice City, on the same block as the Fleeca branch",
+          "note": "Walk in through the south-side main doors (no unlock needed), take the lobby lift to the top and the short stairs to the helipad. There's a parachute and a Collectible Card on the roof, so grab the card before you jump.",
+          "source": [
+            "https://www.dexerto.com/wikis/gta-6/easter-eggs/driscoll-tower/",
+            "Dexerto"
+          ],
+          "thumb": "egg",
+          "img": "img/items/driscoll-tower-rooftop.webp",
+          "imgSource": "https://www.dexerto.com/wikis/gta-6/easter-eggs/driscoll-tower/"
+        },
+        {
+          "item": "Giant sperm whale on the sea floor",
+          "location": "Deep ocean off the Leonida coast (scuba needed); exact spot not written up yet",
+          "note": "A huge sperm whale lying on the sea floor. Several creators have shown it.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/giant-sperm-whale",
+            "Vice City DB"
+          ],
+          "thumb": "egg",
+          "img": "img/items/giant-sperm-whale.webp",
+          "imgSource": "https://vicecitydb.org/easter-eggs/giant-sperm-whale"
+        },
+        {
+          "item": "Narcos trade their star to the Los Santos Panic",
+          "location": "Sports bulletin on The Wipe radio station (heard in Chapter 3)",
+          "note": "Vice City Narcos fans want to burn the stadium down after their star is traded to the Panic (the series' Lakers parody), read as the Luka Doncic trade. NPCs complain about it too. Unconfirmed: two player clips so far.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/luka-doncic-trade-radio-bulletin",
+            "Vice City DB"
           ],
           "thumb": "note"
         }
@@ -8915,7 +9104,7 @@
       "id": "glitches",
       "short": "Glitches",
       "heading": "Glitches and Bugs",
-      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (135 entries, file updated 1 Dec 2026, 2:10 PM AEST), plus extra reports found by research. Rockstar's post-launch updates 01.002.002 (23 Nov 2026, US time) and 01.003.000 (Title Update 930.087.001, 30 Nov 2026) came with official patch notes; see their entries below. Fixes listed there are noted on the matching bugs.",
+      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (135 entries, file updated 1 Dec 2026, 9:06 PM AEST), plus extra reports found by research. Rockstar's post-launch updates 01.002.002 (23 Nov 2026, US time) and 01.003.000 (Title Update 930.087.001, 30 Nov 2026) came with official patch notes; see their entries below. Fixes listed there are noted on the matching bugs.",
       "items": [
         {
           "item": "Prologue: Lucia falls through the map after being tased",
@@ -11132,8 +11321,8 @@
         },
         {
           "item": "Stash bag crouch duplication (money glitch)",
-          "location": "Any full stash bag, crouched and standing still; works on 01.002.002",
-          "note": "Drop the bag from the Items wheel, turn only the camera and pick it up again; the value adds each time until it stops (marked bills cap at about $320K). If you can't pick it up, switch character or reload.",
+          "location": "Any full stash bag, crouched and standing still; still works on 01.003.000",
+          "note": "Drop the bag from the Items wheel, turn only the camera and pick it up again; the value adds each time until it stops (marked bills cap at about $320K). If you can't pick it up, switch character or reload. Insider Gaming tested it after 01.003.000: about $10,000 to over $300,000 in 8 to 12 repeats; the patch notes don't mention it.",
           "source": [
             "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
             "PC Gamer"
@@ -11358,6 +11547,56 @@
           "note": "Crashes to the home screen. 01.002.002 didn't fix it for the reporter and the 01.003.000 notes don't name it. Top player fix: HDR and 120Hz off, 1080p, then Safe Mode > Clear Cache and Rebuild Database. One report.",
           "source": [
             "https://gta6bugs.com/bugs/gta-6-collect-chemicals-for-kyle-crash-ce-108255-1",
+            "GTA6BUGS"
+          ],
+          "thumb": "crash"
+        },
+        {
+          "item": "Yasmani's Gold Blammer job won't close",
+          "location": "After handing Yasmani the Gold Blammer necklace, Chapter 3, PS5 #493",
+          "note": "He takes the necklace but the job stays open with all 4 Rockridge shops ticked, so he won't give out the next one. Untested tip: hand it in as the character who took the job. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-yasmanis-gold-blammer-job-wont-finish-after-you-hand-over-the-493",
+            "GTA6BUGS"
+          ],
+          "thumb": "softlock"
+        },
+        {
+          "item": "Other stolen cars vanish at Pay 'n' Spray",
+          "location": "Cars parked outside a Pay 'n' Spray while you sell one, PS5 #490",
+          "note": "The other valuable cars were gone when he drove out; the game seems to clear parked cars when you enter. Sell one car per trip, or park the rest in a garage first. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-other-stolen-cars-vanish-while-you-sell-one-at-a-pay-n-spray-490",
+            "GTA6BUGS"
+          ],
+          "thumb": "despawn"
+        },
+        {
+          "item": "5th Keep It PG race never appears",
+          "location": "Port Gellhorn Raceway after winning the first four, PS5 #489",
+          "note": "Blocks 100% completion. Things to try: sleep so a day passes, read every text and email, play the next story mission. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-5th-keep-it-pg-race-wont-appear-at-port-gellhorn-raceway-cant-get-489",
+            "GTA6BUGS"
+          ],
+          "thumb": "stuck"
+        },
+        {
+          "item": "Thrown through the windshield for no reason",
+          "location": "Escaping a jewelry store robbery in a stolen police car, Xbox 1.0.3.0 #486",
+          "note": "Slow motion, then Jason and Lucia both fly through the windshield and die with nothing on the road; the car keeps going. Reload rather than lose the loot, and save after robberies. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-jason-and-lucia-get-thrown-through-the-windshield-for-no-reason-486",
+            "GTA6BUGS"
+          ],
+          "thumb": "physics"
+        },
+        {
+          "item": "Crash on the way to the buyer after an armored truck robbery",
+          "location": "Driving the loot to the buyer, Xbox #491",
+          "note": "Crashed halfway there. Fully restart the console (not Quick Resume) and save right after the robbery so you keep the loot. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-crashes-on-the-way-to-the-buyer-after-an-armored-truck-robbery-491",
             "GTA6BUGS"
           ],
           "thumb": "crash"
