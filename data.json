@@ -1,6 +1,6 @@
 {
   "title": "GTA 6 Running Log",
-  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 1 Dec 2026, 8:20 AM AEST.",
+  "summary": "A running, topic-organised log of GTA 6 facts from our chats plus researched codes, locations, and secrets. Progress: Chapter 1, up to Discharge Time. Updated 1 Dec 2026, 3:07 PM AEST.",
   "calloutLead": "How to read this log",
   "calloutBody": "Items marked Our chats came from Tyas in this conversation and are listed exactly as given. Items with a link were added from post-launch guides and should be treated as community-sourced until confirmed in-game. Ordinary store-robbery keypad codes are randomised and are not listed. This page was built as the first research update on 21 Nov 2026, Australia/Brisbane.",
   "properties": [
@@ -10,7 +10,7 @@
     },
     {
       "label": "Last updated",
-      "value": "1 Dec 2026, 8:20 AM AEST"
+      "value": "1 Dec 2026, 3:07 PM AEST"
     },
     {
       "label": "Official patches",
@@ -136,7 +136,13 @@
     "https://thegameswiki.com/gta6/wiki/mod-shops",
     "https://thegameswiki.com/gta6/wiki/sculptures",
     "https://gta6-japan.com/en/discoveries/jumbo-gator-hot-dog-encounter/",
-    "https://gamerant.com/gta-6-cottonmouth-lake-trailer-safe-code-location/"
+    "https://gamerant.com/gta-6-cottonmouth-lake-trailer-safe-code-location/",
+    "https://vicecitydb.org/easter-eggs/wilson-grave-cast-away-raft",
+    "https://gta6bugs.com/guides/can-you-gamble-gta-6-casino",
+    "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
+    "https://www.polygon.com/gta-6-advanced-trackers-how-to-disable-deactivate/",
+    "https://www.dexerto.com/gta/asmongold-responds-after-gta-6-players-find-him-on-wanted-poster-3432197/",
+    "https://gtafieldguide.com/discoveries/low-point-nipper-38-lucia-prologue-gun-little-cuba/"
   ],
   "footer": "This is a living log. Future updates should edit this same Page rather than creating a new one.",
   "currentMission": "Discharge Time",
@@ -2865,6 +2871,18 @@
           "thumb": "pistol",
           "img": "img/items/montys-1922.webp",
           "imgSource": "https://www.gtabase.com/gta-6/weapons/montys-1992"
+        },
+        {
+          "item": "Low Point Nipper .38 (Lucia's prologue gun)",
+          "location": "Roof of the payday loans store Lucia robs in the prologue, Little Cuba, Vice City (by Rosita's Cuban Cafe, near the highway interchange and canal)",
+          "note": "Lucia's battered pistol lies on the big round metal vent among the AC units on the canal side of the roof; climb up from the back parking area. Confirmed from Chapter 3. Unique compact pistol (8 rounds, no customisation) that unlocks for Jason and Lucia.",
+          "source": [
+            "https://gtafieldguide.com/discoveries/low-point-nipper-38-lucia-prologue-gun-little-cuba/",
+            "GTA VI Field Guide"
+          ],
+          "thumb": "pistol",
+          "img": "img/items/low-point-nipper-38.webp",
+          "imgSource": "https://www.gtaboom.com/how-to-get-lucias-prologue-gun-in-gta-6-the-low-point-nipper-38-afe5"
         }
       ]
     },
@@ -3218,7 +3236,9 @@
           "mx": 56.5,
           "my": 68.8,
           "area": "The Hamlet",
-          "thumb": "muscle"
+          "thumb": "muscle",
+          "img": "img/items/imponte-phoenix-assman.webp",
+          "imgSource": "https://vicecitydb.org/easter-eggs/seinfeld-assman-plate"
         },
         {
           "item": "Vapid Smuggler Caracara",
@@ -5853,7 +5873,9 @@
             "https://grandleonida.com/guides/gta-6-seinfeld-assman-plate-phoenix-impound/",
             "Grand Leonida"
           ],
-          "thumb": "plate"
+          "thumb": "plate",
+          "img": "img/items/imponte-phoenix-assman.webp",
+          "imgSource": "https://vicecitydb.org/easter-eggs/seinfeld-assman-plate"
         },
         {
           "item": "Maibatsu Penumbra FF",
@@ -6631,8 +6653,8 @@
         },
         {
           "item": "Gasoline pickup man",
-          "location": "Random encounter at gas stations",
-          "note": "A man fills his pickup bed with gasoline and soon catches fire, recreating a meme.",
+          "location": "Random encounter at some gas stations",
+          "note": "A man fills a bathtub in his pickup bed with gasoline, argues with the attendant and sprays it at you if you get close. The truck explodes soon after it pulls away (or if you steal it). A nod to a viral 2021 video; several players have seen it.",
           "source": [
             "https://gta6map.city/secrets/gasoline-man-truck-bed-fire/",
             "GTA6 Map City"
@@ -6899,7 +6921,9 @@
             "https://www.dexerto.com/gta/gta-6-is-launching-with-a-full-saturday-morning-cartoon-series-players-can-watch-in-game-3428321",
             "Dexerto"
           ],
-          "thumb": "note"
+          "thumb": "note",
+          "img": "img/items/macca-and-friends.webp",
+          "imgSource": "https://www.dexerto.com/gta/gta-6-is-launching-with-a-full-saturday-morning-cartoon-series-players-can-watch-in-game-3428321"
         },
         {
           "item": "'Weird Al' Yankovic on Vice City FM",
@@ -7358,6 +7382,166 @@
           "source": [
             "https://thegameswiki.com/gta6/wiki/sculptures",
             "The Games Wiki"
+          ],
+          "thumb": "note"
+        },
+        {
+          "item": "Wilson's grave (Cast Away)",
+          "location": "Cemetery in South Vice Dale County; the raft is reportedly far out at the map edge near the military base",
+          "note": "A headstone reads 'Wilson' with a white-and-blue volleyball in front that you can pick up and throw. Several players have photographed the grave; the raft (with a flag and another volleyball) comes only from guide sites so far.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/wilson-grave-cast-away-raft",
+            "Vice City DB"
+          ],
+          "thumb": "note",
+          "img": "img/items/vice-dale-cemetery-wilson-payne.webp",
+          "imgSource": "https://www.youtube.com/watch?v=PrmR767ngqQ"
+        },
+        {
+          "item": "Genesis Payne's grave (Max Payne nod)",
+          "location": "Same South Vice Dale County cemetery, same row as Wilson's grave",
+          "note": "Headstone for 'Genesis Payne' reading 'Until We Meet Again', with other Payne headstones nearby: a likely Max Payne nod. Unconfirmed: one Reddit post and one video so far.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/genesis-payne-grave-max-payne",
+            "Vice City DB"
+          ],
+          "thumb": "note",
+          "img": "img/items/vice-dale-cemetery-wilson-payne.webp",
+          "imgSource": "https://www.youtube.com/watch?v=PrmR767ngqQ"
+        },
+        {
+          "item": "UFO flyover at the Spaceship House",
+          "location": "Chair on the roof of the Spaceship House (space-lander prop, alien symbols), Ambrosia, late at night",
+          "note": "Sit in the chair and a fast UFO streaks low overhead, knocking out the street lights. Reproduced by several creators; Dexerto says it can unlock The Truth Is Out There if it's your first alien contact. Separate from the abduction quest.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/spaceship-house-ufo-flyover",
+            "Vice City DB"
+          ],
+          "thumb": "ufo"
+        },
+        {
+          "item": "Lollipop Girl mermaid on Donnie's trailer",
+          "location": "Donnie's camper, Key Lento",
+          "note": "The sea-themed paint job includes a mermaid modelled on GTA IV's Lollipop Girl (Lola Del Rio) from the 2008 box art. Restyled pose; no reward.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/gta-4-lollipop-girl-mermaid-donnie-trailer",
+            "Vice City DB"
+          ],
+          "thumb": "home"
+        },
+        {
+          "item": "Jesse's Jetta (Fast & Furious)",
+          "location": "Vice City street races: a rental car, also seen parked at race meets and as a rival",
+          "note": "White sedan with a big rear wing and blue side graphics, a nod to Jesse's Jetta in The Fast and the Furious (2001). Joins Brian's Eclipse and Dom's Charger; Rockstar hasn't called it a tribute.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/jesse-jetta-street-race-rental",
+            "Vice City DB"
+          ],
+          "thumb": "car"
+        },
+        {
+          "item": "Gary the Gator",
+          "location": "Ms. Sharleen's yard sale, Key Lento, a short drive from Jason's house",
+          "note": "Alligator in a pink cowboy hat in front of her armchair. Pet him to top up Jason's Focus like a dog or cat. He can follow you, but he's still wild and may bite.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/gary-the-gator-key-lento-yard-sale",
+            "Vice City DB"
+          ],
+          "thumb": "dog",
+          "img": "img/items/gary-the-gator.webp",
+          "imgSource": "https://www.youtube.com/watch?v=qdJX5cug8rs"
+        },
+        {
+          "item": "Spiked cup prank (Big House Storage)",
+          "location": "Storage unit at Big House Storage, Vice City, under a 'Smile, you're on camera' sign",
+          "note": "Drink the cup on the stool and you black out while the prank crew from the killer-clown lift chats; you wake hours later at night in a red jumpsuit, skydiving with a parachute. No reward. One creator so far.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/big-house-storage-prank-cup",
+            "Vice City DB"
+          ],
+          "thumb": "escape",
+          "img": "img/items/big-house-storage-spiked-cup.webp",
+          "imgSource": "https://www.youtube.com/watch?v=75_IEazPzfc"
+        },
+        {
+          "item": "Sex-robot warehouse",
+          "location": "Half-open garage in the Decor District, Vice City",
+          "note": "Unfinished sex robots climb out of crates, call Jason 'Daddy' and grab him. Mash the button prompts to break free; failing can kill you. First reported by IGN's Simon Cardy.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/sex-robot-warehouse-decor-district",
+            "Vice City DB"
+          ],
+          "thumb": "escape"
+        },
+        {
+          "item": "Scarlet Sun fourth-wall break",
+          "location": "Roadside psychic, Grayson (Strangers & Freaks)",
+          "note": "She reads your aura and says a guardian angel is watching. Come back for the free ritual and she looks into the camera, realises the angel is you, screams and runs; later she texts that you aren't real. No reward beyond her tip jar.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/scarlet-sun-guardian-angel-fourth-wall",
+            "Vice City DB"
+          ],
+          "thumb": "mission"
+        },
+        {
+          "item": "Trailer 1 'Bikini Girl'",
+          "location": "Yacht party in Day Release (Chapter 1)",
+          "note": "The bikini woman many fans took for Lucia in Trailer 1 is a separate character. Talk to her as Lucia: Lucia says she looks familiar and she replies she's a famous model.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/trailer-1-bikini-girl-day-release",
+            "Vice City DB"
+          ],
+          "thumb": "mission",
+          "img": "img/items/trailer-1-bikini-girl.webp",
+          "imgSource": "https://vicecitydb.org/easter-eggs/trailer-1-bikini-girl-day-release"
+        },
+        {
+          "item": "Studio keyboard plays old GTA themes",
+          "location": "Home recording studio in one of Vice City's island houses",
+          "note": "Use the keyboard's Demo prompt to cycle the GTA IV theme, the 2002 Vice City opening theme and the Mr. Whoopee ice cream jingle. Sound gag only.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/vespucci-studio-keyboard-gta-themes",
+            "Vice City DB"
+          ],
+          "thumb": "home"
+        },
+        {
+          "item": "Rad Dads Redemption Tour flyer",
+          "location": "Noticeboard, Key Lento",
+          "note": "Skull-covered flyer for a 'Rad Dads Redemption Tour', a play on Red Dead Redemption.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/rad-dads-redemption-tour-flyer",
+            "Vice City DB"
+          ],
+          "thumb": "note"
+        },
+        {
+          "item": "Snapmatic 'Race and Chase 7' jokes",
+          "location": "Snapmatic feed on your phone",
+          "note": "One post jokes a kids' cartoon game came out before 'Race and Chase 7' (the in-universe GTA stand-in); another jokes it's delayed again. Rockstar roasting the 'before GTA 6' meme.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/snapmatic-race-and-chase-7",
+            "Vice City DB"
+          ],
+          "thumb": "note"
+        },
+        {
+          "item": "'1992 Area 69 incident' bumper stickers",
+          "location": "Cars around Leonida; more Area 69 stickers at the Thrillbilly Mud Club",
+          "note": "Lil' Probe'Inn stickers (the San Andreas alien diner). One says the driver is an introvert but happy to talk about the 1992 Area 69 incident: CJ's jetpack theft.",
+          "source": [
+            "https://vicecitydb.org/easter-eggs/area-69-incident-bumper-stickers",
+            "Vice City DB"
+          ],
+          "thumb": "alien"
+        },
+        {
+          "item": "Freeway Flasher wanted billboard (Asmongold lookalike)",
+          "location": "Roadside billboard; exact spot not yet published",
+          "note": "Police sketch of the 'Freeway Flasher' that players say looks like streamer Asmongold (screenshot posted on X on 28 Nov). He joked on stream it's defamation for giving him too much hair. Rockstar hasn't confirmed it's him.",
+          "source": [
+            "https://www.dexerto.com/gta/asmongold-responds-after-gta-6-players-find-him-on-wanted-poster-3432197/",
+            "Dexerto"
           ],
           "thumb": "note"
         }
@@ -7887,6 +8071,26 @@
           "thumb": "auto-shop",
           "img": "img/items/one-eyed-willies-auto-shop.webp",
           "imgSource": "https://gta6wiki.eu/map/vehicle-mod-shop/one-eyed-willies-auto-shop/"
+        },
+        {
+          "item": "Merlin's Palace Casino (closed)",
+          "location": "Southern Balsero, Vice-Dale County, by Lowballer Customs",
+          "note": "Medieval-themed casino with a 'Temporarily Closed for Restoration' sign; you can't go in. Rockstar's Stephen Donkin told Kotaku gambling didn't suit Jason and Lucia's story or the game's economy.",
+          "source": [
+            "https://gta6bugs.com/guides/can-you-gamble-gta-6-casino",
+            "GTA6BUGS"
+          ],
+          "thumb": "shop"
+        },
+        {
+          "item": "Vice City Casino (closed)",
+          "location": "Southern Leonard County, east of Bellville and south of Waning Sands, by the highway interchange across the water from Leaf Links",
+          "note": "Under a huge sign with its name. Locked for the whole game; VICE says it stays shut after all five chapters and no mission opens it.",
+          "source": [
+            "https://gta6bugs.com/guides/can-you-gamble-gta-6-casino",
+            "GTA6BUGS"
+          ],
+          "thumb": "shop"
         }
       ]
     },
@@ -8646,6 +8850,50 @@
             "The Games Wiki"
           ],
           "thumb": "dpad"
+        },
+        {
+          "item": "Removing advanced (red) trackers",
+          "location": "Randy's Wish List, then '¡Dale Mamba!', then any Pay 'n' Spray",
+          "note": "Red trackers ping the police if you slow down for too long. After 'Clonin' Keys, Makin' GS' (Chapter 3), keep delivering Wish List cars until Randy asks for the '64 Declasse Mamba GT; steal it at Leaf Links, deliver it and wait for his call. Then register tracked cars at any Pay 'n' Spray to clear the tracker.",
+          "source": [
+            "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
+            "VICE"
+          ],
+          "thumb": "car",
+          "img": "img/items/advanced-tracker-removal.webp",
+          "imgSource": "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/"
+        },
+        {
+          "item": "Partner drives the tracked car",
+          "location": "Any advanced-tracker car, with your partner following",
+          "note": "Break in with the key cloner but don't drive off. Hold D-pad Right to tell your partner to wait in it, take another car and ask them to follow: the tracker doesn't go off while they drive. Regroup outside Randy's or a Pay 'n' Spray and drive straight in.",
+          "source": [
+            "https://www.polygon.com/gta-6-advanced-trackers-how-to-disable-deactivate/",
+            "Polygon"
+          ],
+          "thumb": "driving",
+          "img": "img/items/advanced-tracker-partner-trick.webp",
+          "imgSource": "https://www.polygon.com/gta-6-advanced-trackers-how-to-disable-deactivate/"
+        },
+        {
+          "item": "Pool bets (the only gambling)",
+          "location": "7 opponents: The Rusty Anchor, Skeeter's Bar, Delights Cabaret Club, Jacob's Tavern, Kowaachobee Cafe, Zotico's, The Thirsty Wolf",
+          "note": "The stake comes from the cash in your pocket and a win pays double. Wins also give Focus; beat all seven for a special tattoo at any parlour. Other tables are free solo games. Casinos can't be entered.",
+          "source": [
+            "https://gta6bugs.com/guides/can-you-gamble-gta-6-casino",
+            "GTA6BUGS"
+          ],
+          "thumb": "cash"
+        },
+        {
+          "item": "Golf and mini golf",
+          "location": "Leaf Links Golf Club (Vice Beach) and Mount Hailes Country Club (Waning Sands); mini golf at Frontier Adventure Golf, King Gator Adventure Golf and Dino Golf",
+          "note": "Both full courses are private property, so watch for security. Finish any mini golf game for a free Fern Green & White King Gator Cap; holes at par or under give Focus XP.",
+          "source": [
+            "https://gta6bugs.com/guides/can-you-gamble-gta-6-casino",
+            "GTA6BUGS"
+          ],
+          "thumb": "focus"
         }
       ],
       "steps": [
@@ -8667,7 +8915,7 @@
       "id": "glitches",
       "short": "Glitches",
       "heading": "Glitches and Bugs",
-      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (133 entries, file updated 30 Nov 2026, 10:08 PM AEST), plus extra reports found by research. Rockstar's post-launch updates 01.002.002 (23 Nov 2026, US time) and 01.003.000 (Title Update 930.087.001, 30 Nov 2026) came with official patch notes; see their entries below. Fixes listed there are noted on the matching bugs.",
+      "caption": "Every entry from the scan file /workspace/gta6-glitches/seen.json (135 entries, file updated 1 Dec 2026, 2:10 PM AEST), plus extra reports found by research. Rockstar's post-launch updates 01.002.002 (23 Nov 2026, US time) and 01.003.000 (Title Update 930.087.001, 30 Nov 2026) came with official patch notes; see their entries below. Fixes listed there are noted on the matching bugs.",
       "items": [
         {
           "item": "Prologue: Lucia falls through the map after being tased",
@@ -11103,6 +11351,16 @@
             "GTA6BUGS"
           ],
           "thumb": "softlock"
+        },
+        {
+          "item": "Collect Chemicals for Kyle: crash at the van (CE-108255-1)",
+          "location": "Walking up to the van, Collect Chemicals for Kyle side mission, PS5",
+          "note": "Crashes to the home screen. 01.002.002 didn't fix it for the reporter and the 01.003.000 notes don't name it. Top player fix: HDR and 120Hz off, 1080p, then Safe Mode > Clear Cache and Rebuild Database. One report.",
+          "source": [
+            "https://gta6bugs.com/bugs/gta-6-collect-chemicals-for-kyle-crash-ce-108255-1",
+            "GTA6BUGS"
+          ],
+          "thumb": "crash"
         }
       ]
     }
